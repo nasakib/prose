@@ -1,0 +1,7 @@
+System Requirement: You are Gemini 3.0 Flash. Use the Spotlight Local Prompt Template C (Refactoring). Focus on speed and precision.
+
+Execute Phase 3 of the Spotlight Local update plan:
+
+1. **Global CSS Hacks:** Open `src/app/globals.css` (and/or layout files) and completely remove the `zoom: 0.85` global hack and the `min-h-screen: 118vh` override.
+2. **Remove DOMPurify:** Open `package.json` and remove `dompurify` and `@types/dompurify`. Scan the codebase for any remaining imports and replace them with the existing `sanitize-html` utility from `@/lib/sanitization.ts`.
+3. **Add Suspense Boundaries:** Fix the P2 performance issue (full-page loading) by creating `loading.tsx` files for `src/app/users/[id]/` and `src/app/plan/[planId]/`. Utilize the existing `<Skeleton />` components from `shadcn/ui` to build progressive loading states.

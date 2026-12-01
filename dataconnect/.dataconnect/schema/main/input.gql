@@ -1,0 +1,4854 @@
+"""
+✨ `BusinessPage_KeyOutput` returns the primary key fields of table type `BusinessPage`.
+
+It has the same format as `BusinessPage_Key`, but is only used as mutation return value.
+"""
+scalar BusinessPage_KeyOutput
+"""
+✨ `BusinessRole_KeyOutput` returns the primary key fields of table type `BusinessRole`.
+
+It has the same format as `BusinessRole_Key`, but is only used as mutation return value.
+"""
+scalar BusinessRole_KeyOutput
+"""
+✨ `ChatMessage_KeyOutput` returns the primary key fields of table type `ChatMessage`.
+
+It has the same format as `ChatMessage_Key`, but is only used as mutation return value.
+"""
+scalar ChatMessage_KeyOutput
+"""
+✨ `ChatParticipant_KeyOutput` returns the primary key fields of table type `ChatParticipant`.
+
+It has the same format as `ChatParticipant_Key`, but is only used as mutation return value.
+"""
+scalar ChatParticipant_KeyOutput
+"""
+✨ `ChatThread_KeyOutput` returns the primary key fields of table type `ChatThread`.
+
+It has the same format as `ChatThread_Key`, but is only used as mutation return value.
+"""
+scalar ChatThread_KeyOutput
+"""
+✨ `Comment_KeyOutput` returns the primary key fields of table type `Comment`.
+
+It has the same format as `Comment_Key`, but is only used as mutation return value.
+"""
+scalar Comment_KeyOutput
+"""
+✨ `Connection_KeyOutput` returns the primary key fields of table type `Connection`.
+
+It has the same format as `Connection_Key`, but is only used as mutation return value.
+"""
+scalar Connection_KeyOutput
+"""
+✨ `Listing_KeyOutput` returns the primary key fields of table type `Listing`.
+
+It has the same format as `Listing_Key`, but is only used as mutation return value.
+"""
+scalar Listing_KeyOutput
+"""
+✨ `Post_KeyOutput` returns the primary key fields of table type `Post`.
+
+It has the same format as `Post_Key`, but is only used as mutation return value.
+"""
+scalar Post_KeyOutput
+"""
+✨ `PostLike_KeyOutput` returns the primary key fields of table type `PostLike`.
+
+It has the same format as `PostLike_Key`, but is only used as mutation return value.
+"""
+scalar PostLike_KeyOutput
+"""
+✨ `Repost_KeyOutput` returns the primary key fields of table type `Repost`.
+
+It has the same format as `Repost_Key`, but is only used as mutation return value.
+"""
+scalar Repost_KeyOutput
+"""
+✨ `Spot_KeyOutput` returns the primary key fields of table type `Spot`.
+
+It has the same format as `Spot_Key`, but is only used as mutation return value.
+"""
+scalar Spot_KeyOutput
+"""
+✨ `Tribe_KeyOutput` returns the primary key fields of table type `Tribe`.
+
+It has the same format as `Tribe_Key`, but is only used as mutation return value.
+"""
+scalar Tribe_KeyOutput
+"""
+✨ `User_KeyOutput` returns the primary key fields of table type `User`.
+
+It has the same format as `User_Key`, but is only used as mutation return value.
+"""
+scalar User_KeyOutput
+"""
+✨ Generated data input type for table 'BusinessPage'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input BusinessPage_Data {
+  """
+  ✨ Generated from Field `BusinessPage`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `BusinessPage`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessPage`.`ownerId` of type `String!`
+  """
+  ownerId: String
+  """
+  ✨ `_expr` server value variant of `ownerId` (✨ Generated from Field `BusinessPage`.`ownerId` of type `String!`)
+  """
+  ownerId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessPage`.`owner` of type `User!`
+  """
+  owner: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier` of type `Int`
+  """
+  authTier: Int
+  """
+  ✨ `_expr` server value variant of `authTier` (✨ Generated from Field `BusinessPage`.`authTier` of type `Int`)
+  """
+  authTier_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `authTier` (✨ Generated from Field `BusinessPage`.`authTier` of type `Int`)
+  """
+  authTier_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessPage`.`description` of type `String`
+  """
+  description: String
+  """
+  ✨ `_expr` server value variant of `description` (✨ Generated from Field `BusinessPage`.`description` of type `String`)
+  """
+  description_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessPage`.`name` of type `String!`
+  """
+  name: String
+  """
+  ✨ `_expr` server value variant of `name` (✨ Generated from Field `BusinessPage`.`name` of type `String!`)
+  """
+  name_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessPage`.`username` of type `String`
+  """
+  username: String
+  """
+  ✨ `_expr` server value variant of `username` (✨ Generated from Field `BusinessPage`.`username` of type `String`)
+  """
+  username_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'BusinessPage'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input BusinessPage_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [BusinessPage_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: BusinessPage_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [BusinessPage_Filter!]
+  """
+  ✨ Generated from Field `BusinessPage`.`id` of type `String!`
+  """
+  id: String_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`ownerId` of type `String!`
+  """
+  ownerId: String_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`owner` of type `User!`
+  """
+  owner: User_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier` of type `Int`
+  """
+  authTier: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`description` of type `String`
+  """
+  description: String_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`name` of type `String!`
+  """
+  name: String_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`username` of type `String`
+  """
+  username: String_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`businessRoles_on_businessPage` of type `[BusinessRole!]!`
+  """
+  businessRoles_on_businessPage: BusinessRole_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`chatMessages_on_businessPage` of type `[ChatMessage!]!`
+  """
+  chatMessages_on_businessPage: ChatMessage_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`chatParticipants_on_businessPage` of type `[ChatParticipant!]!`
+  """
+  chatParticipants_on_businessPage: ChatParticipant_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`comments_on_businessPage` of type `[Comment!]!`
+  """
+  comments_on_businessPage: Comment_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`connections_on_followerBusinessPage` of type `[Connection!]!`
+  """
+  connections_on_followerBusinessPage: Connection_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`connections_on_followingBusinessPage` of type `[Connection!]!`
+  """
+  connections_on_followingBusinessPage: Connection_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`listings_on_businessPage` of type `[Listing!]!`
+  """
+  listings_on_businessPage: Listing_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`posts_on_businessPage` of type `[Post!]!`
+  """
+  posts_on_businessPage: Post_ListFilter
+  """
+  ✨ Generated from Field `BusinessPage`.`reposts_on_businessPage` of type `[Repost!]!`
+  """
+  reposts_on_businessPage: Repost_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'BusinessPage'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input BusinessPage_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [BusinessPage_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: BusinessPage_Filter
+}
+"""
+✨ Generated having input type for table 'BusinessPage'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input BusinessPage_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [BusinessPage_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: BusinessPage_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [BusinessPage_Having!]
+  """
+  ✨ Generated from Field `BusinessPage`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_count` of type `Int!`
+  """
+  authTier_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`description_count` of type `Int!`
+  """
+  description_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`name_count` of type `Int!`
+  """
+  name_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`ownerId_count` of type `Int!`
+  """
+  ownerId_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`username_count` of type `Int!`
+  """
+  username_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_sum` of type `Int`
+  """
+  authTier_sum: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_avg` of type `Float`
+  """
+  authTier_avg: Float_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_min` of type `Int`
+  """
+  authTier_min: Int_Filter
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_max` of type `Int`
+  """
+  authTier_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'BusinessPage'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input BusinessPage_Key {
+  """
+  ✨ Generated from Field `BusinessPage`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `BusinessPage`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'BusinessPage'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input BusinessPage_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: BusinessPage_Filter
+}
+"""
+✨ Generated order input type for table 'BusinessPage'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input BusinessPage_Order {
+  """
+  ✨ Generated from Field `BusinessPage`.`id` of type `String!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`ownerId` of type `String!`
+  """
+  ownerId: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`owner` of type `User!`
+  """
+  owner: User_Order
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier` of type `Int`
+  """
+  authTier: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`description` of type `String`
+  """
+  description: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`name` of type `String!`
+  """
+  name: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`username` of type `String`
+  """
+  username: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_count` of type `Int!`
+  """
+  authTier_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`description_count` of type `Int!`
+  """
+  description_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`name_count` of type `Int!`
+  """
+  name_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`ownerId_count` of type `Int!`
+  """
+  ownerId_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`username_count` of type `Int!`
+  """
+  username_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_sum` of type `Int`
+  """
+  authTier_sum: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_avg` of type `Float`
+  """
+  authTier_avg: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_min` of type `Int`
+  """
+  authTier_min: OrderDirection
+  """
+  ✨ Generated from Field `BusinessPage`.`authTier_max` of type `Int`
+  """
+  authTier_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'BusinessRole'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input BusinessRole_Data {
+  """
+  ✨ Generated from Field `BusinessRole`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `BusinessRole`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `BusinessRole`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPageId` of type `String!`
+  """
+  businessPageId: String
+  """
+  ✨ `_expr` server value variant of `businessPageId` (✨ Generated from Field `BusinessRole`.`businessPageId` of type `String!`)
+  """
+  businessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessRole`.`userId` of type `String!`
+  """
+  userId: String
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `BusinessRole`.`userId` of type `String!`)
+  """
+  userId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPage` of type `BusinessPage!`
+  """
+  businessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessRole`.`user` of type `User!`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `BusinessRole`.`role` of type `String!`
+  """
+  role: String
+  """
+  ✨ `_expr` server value variant of `role` (✨ Generated from Field `BusinessRole`.`role` of type `String!`)
+  """
+  role_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'BusinessRole'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input BusinessRole_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [BusinessRole_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: BusinessRole_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [BusinessRole_Filter!]
+  """
+  ✨ Generated from Field `BusinessRole`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPageId` of type `String!`
+  """
+  businessPageId: String_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`userId` of type `String!`
+  """
+  userId: String_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPage` of type `BusinessPage!`
+  """
+  businessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`user` of type `User!`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`role` of type `String!`
+  """
+  role: String_Filter
+}
+"""
+✨ Generated first-row input type for table 'BusinessRole'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input BusinessRole_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [BusinessRole_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: BusinessRole_Filter
+}
+"""
+✨ Generated having input type for table 'BusinessRole'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input BusinessRole_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [BusinessRole_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: BusinessRole_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [BusinessRole_Having!]
+  """
+  ✨ Generated from Field `BusinessRole`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPageId_count` of type `Int!`
+  """
+  businessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`role_count` of type `Int!`
+  """
+  role_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`userId_count` of type `Int!`
+  """
+  userId_count: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `BusinessRole`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'BusinessRole'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input BusinessRole_Key {
+  """
+  ✨ Generated from Field `BusinessRole`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `BusinessRole`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'BusinessRole'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input BusinessRole_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: BusinessRole_Filter
+}
+"""
+✨ Generated order input type for table 'BusinessRole'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input BusinessRole_Order {
+  """
+  ✨ Generated from Field `BusinessRole`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPageId` of type `String!`
+  """
+  businessPageId: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`userId` of type `String!`
+  """
+  userId: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPage` of type `BusinessPage!`
+  """
+  businessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `BusinessRole`.`user` of type `User!`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `BusinessRole`.`role` of type `String!`
+  """
+  role: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`businessPageId_count` of type `Int!`
+  """
+  businessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`role_count` of type `Int!`
+  """
+  role_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`userId_count` of type `Int!`
+  """
+  userId_count: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `BusinessRole`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'ChatMessage'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input ChatMessage_Data {
+  """
+  ✨ Generated from Field `ChatMessage`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `ChatMessage`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `ChatMessage`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: String
+  """
+  ✨ `_expr` server value variant of `authorBusinessPageId` (✨ Generated from Field `ChatMessage`.`authorBusinessPageId` of type `String`)
+  """
+  authorBusinessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`authorUserId` of type `String`
+  """
+  authorUserId: String
+  """
+  ✨ `_expr` server value variant of `authorUserId` (✨ Generated from Field `ChatMessage`.`authorUserId` of type `String`)
+  """
+  authorUserId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId` of type `Int`
+  """
+  replyToId: Int
+  """
+  ✨ `_expr` server value variant of `replyToId` (✨ Generated from Field `ChatMessage`.`replyToId` of type `Int`)
+  """
+  replyToId_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `replyToId` (✨ Generated from Field `ChatMessage`.`replyToId` of type `Int`)
+  """
+  replyToId_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`threadId` of type `String!`
+  """
+  threadId: String
+  """
+  ✨ `_expr` server value variant of `threadId` (✨ Generated from Field `ChatMessage`.`threadId` of type `String!`)
+  """
+  threadId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`replyTo` of type `ChatMessage`
+  """
+  replyTo: ChatMessage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`thread` of type `ChatThread!`
+  """
+  thread: ChatThread_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`user` of type `User`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`content` of type `String!`
+  """
+  content: String
+  """
+  ✨ `_expr` server value variant of `content` (✨ Generated from Field `ChatMessage`.`content` of type `String!`)
+  """
+  content_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `ChatMessage`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `ChatMessage`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `ChatMessage`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'ChatMessage'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input ChatMessage_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [ChatMessage_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: ChatMessage_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [ChatMessage_Filter!]
+  """
+  ✨ Generated from Field `ChatMessage`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: String_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`authorUserId` of type `String`
+  """
+  authorUserId: String_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId` of type `Int`
+  """
+  replyToId: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`threadId` of type `String!`
+  """
+  threadId: String_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`replyTo` of type `ChatMessage`
+  """
+  replyTo: ChatMessage_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`thread` of type `ChatThread!`
+  """
+  thread: ChatThread_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`user` of type `User`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`content` of type `String!`
+  """
+  content: String_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`chatMessages_on_replyTo` of type `[ChatMessage!]!`
+  """
+  chatMessages_on_replyTo: ChatMessage_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'ChatMessage'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input ChatMessage_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [ChatMessage_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: ChatMessage_Filter
+}
+"""
+✨ Generated having input type for table 'ChatMessage'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input ChatMessage_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [ChatMessage_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: ChatMessage_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [ChatMessage_Having!]
+  """
+  ✨ Generated from Field `ChatMessage`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`authorBusinessPageId_count` of type `Int!`
+  """
+  authorBusinessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`authorUserId_count` of type `Int!`
+  """
+  authorUserId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`content_count` of type `Int!`
+  """
+  content_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_count` of type `Int!`
+  """
+  replyToId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`threadId_count` of type `Int!`
+  """
+  threadId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_sum` of type `Int`
+  """
+  replyToId_sum: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_avg` of type `Float`
+  """
+  replyToId_avg: Float_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_min` of type `Int`
+  """
+  replyToId_min: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_max` of type `Int`
+  """
+  replyToId_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'ChatMessage'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input ChatMessage_Key {
+  """
+  ✨ Generated from Field `ChatMessage`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `ChatMessage`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'ChatMessage'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input ChatMessage_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: ChatMessage_Filter
+}
+"""
+✨ Generated order input type for table 'ChatMessage'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input ChatMessage_Order {
+  """
+  ✨ Generated from Field `ChatMessage`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`authorUserId` of type `String`
+  """
+  authorUserId: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId` of type `Int`
+  """
+  replyToId: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`threadId` of type `String!`
+  """
+  threadId: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `ChatMessage`.`replyTo` of type `ChatMessage`
+  """
+  replyTo: ChatMessage_Order
+  """
+  ✨ Generated from Field `ChatMessage`.`thread` of type `ChatThread!`
+  """
+  thread: ChatThread_Order
+  """
+  ✨ Generated from Field `ChatMessage`.`user` of type `User`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `ChatMessage`.`content` of type `String!`
+  """
+  content: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`authorBusinessPageId_count` of type `Int!`
+  """
+  authorBusinessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`authorUserId_count` of type `Int!`
+  """
+  authorUserId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`content_count` of type `Int!`
+  """
+  content_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_count` of type `Int!`
+  """
+  replyToId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`threadId_count` of type `Int!`
+  """
+  threadId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_sum` of type `Int`
+  """
+  replyToId_sum: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_avg` of type `Float`
+  """
+  replyToId_avg: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_min` of type `Int`
+  """
+  replyToId_min: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+  """
+  ✨ Generated from Field `ChatMessage`.`replyToId_max` of type `Int`
+  """
+  replyToId_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'ChatParticipant'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input ChatParticipant_Data {
+  """
+  ✨ Generated from Field `ChatParticipant`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `ChatParticipant`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `ChatParticipant`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPageId` of type `String`
+  """
+  businessPageId: String
+  """
+  ✨ `_expr` server value variant of `businessPageId` (✨ Generated from Field `ChatParticipant`.`businessPageId` of type `String`)
+  """
+  businessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatParticipant`.`threadId` of type `String!`
+  """
+  threadId: String
+  """
+  ✨ `_expr` server value variant of `threadId` (✨ Generated from Field `ChatParticipant`.`threadId` of type `String!`)
+  """
+  threadId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatParticipant`.`userId` of type `String`
+  """
+  userId: String
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `ChatParticipant`.`userId` of type `String`)
+  """
+  userId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatParticipant`.`thread` of type `ChatThread!`
+  """
+  thread: ChatThread_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatParticipant`.`user` of type `User`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt` of type `Timestamp!`
+  """
+  joinedAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `joinedAt` (✨ Generated from Field `ChatParticipant`.`joinedAt` of type `Timestamp!`)
+  """
+  joinedAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `joinedAt` (✨ Generated from Field `ChatParticipant`.`joinedAt` of type `Timestamp!`)
+  """
+  joinedAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `joinedAt` (✨ Generated from Field `ChatParticipant`.`joinedAt` of type `Timestamp!`)
+  """
+  joinedAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'ChatParticipant'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input ChatParticipant_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [ChatParticipant_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: ChatParticipant_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [ChatParticipant_Filter!]
+  """
+  ✨ Generated from Field `ChatParticipant`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPageId` of type `String`
+  """
+  businessPageId: String_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`threadId` of type `String!`
+  """
+  threadId: String_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`userId` of type `String`
+  """
+  userId: String_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`thread` of type `ChatThread!`
+  """
+  thread: ChatThread_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`user` of type `User`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt` of type `Timestamp!`
+  """
+  joinedAt: Timestamp_Filter
+}
+"""
+✨ Generated first-row input type for table 'ChatParticipant'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input ChatParticipant_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [ChatParticipant_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: ChatParticipant_Filter
+}
+"""
+✨ Generated having input type for table 'ChatParticipant'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input ChatParticipant_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [ChatParticipant_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: ChatParticipant_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [ChatParticipant_Having!]
+  """
+  ✨ Generated from Field `ChatParticipant`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPageId_count` of type `Int!`
+  """
+  businessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt_count` of type `Int!`
+  """
+  joinedAt_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`threadId_count` of type `Int!`
+  """
+  threadId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`userId_count` of type `Int!`
+  """
+  userId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt_min` of type `Timestamp`
+  """
+  joinedAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt_max` of type `Timestamp`
+  """
+  joinedAt_max: Timestamp_Filter
+}
+"""
+✨ Generated key input type for table 'ChatParticipant'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input ChatParticipant_Key {
+  """
+  ✨ Generated from Field `ChatParticipant`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `ChatParticipant`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'ChatParticipant'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input ChatParticipant_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: ChatParticipant_Filter
+}
+"""
+✨ Generated order input type for table 'ChatParticipant'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input ChatParticipant_Order {
+  """
+  ✨ Generated from Field `ChatParticipant`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPageId` of type `String`
+  """
+  businessPageId: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`threadId` of type `String!`
+  """
+  threadId: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`userId` of type `String`
+  """
+  userId: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `ChatParticipant`.`thread` of type `ChatThread!`
+  """
+  thread: ChatThread_Order
+  """
+  ✨ Generated from Field `ChatParticipant`.`user` of type `User`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt` of type `Timestamp!`
+  """
+  joinedAt: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`businessPageId_count` of type `Int!`
+  """
+  businessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt_count` of type `Int!`
+  """
+  joinedAt_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`threadId_count` of type `Int!`
+  """
+  threadId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`userId_count` of type `Int!`
+  """
+  userId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt_min` of type `Timestamp`
+  """
+  joinedAt_min: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+  """
+  ✨ Generated from Field `ChatParticipant`.`joinedAt_max` of type `Timestamp`
+  """
+  joinedAt_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'ChatThread'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input ChatThread_Data {
+  """
+  ✨ Generated from Field `ChatThread`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `ChatThread`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatThread`.`tribeId` of type `String`
+  """
+  tribeId: String
+  """
+  ✨ `_expr` server value variant of `tribeId` (✨ Generated from Field `ChatThread`.`tribeId` of type `String`)
+  """
+  tribeId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatThread`.`tribe` of type `Tribe`
+  """
+  tribe: Tribe_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `ChatThread`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `ChatThread`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `ChatThread`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatThread`.`type` of type `String!`
+  """
+  type: String
+  """
+  ✨ `_expr` server value variant of `type` (✨ Generated from Field `ChatThread`.`type` of type `String!`)
+  """
+  type_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt` of type `Timestamp!`
+  """
+  updatedAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `updatedAt` (✨ Generated from Field `ChatThread`.`updatedAt` of type `Timestamp!`)
+  """
+  updatedAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `updatedAt` (✨ Generated from Field `ChatThread`.`updatedAt` of type `Timestamp!`)
+  """
+  updatedAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `updatedAt` (✨ Generated from Field `ChatThread`.`updatedAt` of type `Timestamp!`)
+  """
+  updatedAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'ChatThread'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input ChatThread_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [ChatThread_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: ChatThread_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [ChatThread_Filter!]
+  """
+  ✨ Generated from Field `ChatThread`.`id` of type `String!`
+  """
+  id: String_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`tribeId` of type `String`
+  """
+  tribeId: String_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`tribe` of type `Tribe`
+  """
+  tribe: Tribe_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`type` of type `String!`
+  """
+  type: String_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt` of type `Timestamp!`
+  """
+  updatedAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`chatMessages_on_thread` of type `[ChatMessage!]!`
+  """
+  chatMessages_on_thread: ChatMessage_ListFilter
+  """
+  ✨ Generated from Field `ChatThread`.`chatParticipants_on_thread` of type `[ChatParticipant!]!`
+  """
+  chatParticipants_on_thread: ChatParticipant_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'ChatThread'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input ChatThread_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [ChatThread_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: ChatThread_Filter
+}
+"""
+✨ Generated having input type for table 'ChatThread'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input ChatThread_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [ChatThread_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: ChatThread_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [ChatThread_Having!]
+  """
+  ✨ Generated from Field `ChatThread`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`tribeId_count` of type `Int!`
+  """
+  tribeId_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`type_count` of type `Int!`
+  """
+  type_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt_count` of type `Int!`
+  """
+  updatedAt_count: Int_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt_min` of type `Timestamp`
+  """
+  updatedAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt_max` of type `Timestamp`
+  """
+  updatedAt_max: Timestamp_Filter
+}
+"""
+✨ Generated key input type for table 'ChatThread'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input ChatThread_Key {
+  """
+  ✨ Generated from Field `ChatThread`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `ChatThread`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'ChatThread'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input ChatThread_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: ChatThread_Filter
+}
+"""
+✨ Generated order input type for table 'ChatThread'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input ChatThread_Order {
+  """
+  ✨ Generated from Field `ChatThread`.`id` of type `String!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`tribeId` of type `String`
+  """
+  tribeId: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`tribe` of type `Tribe`
+  """
+  tribe: Tribe_Order
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`type` of type `String!`
+  """
+  type: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt` of type `Timestamp!`
+  """
+  updatedAt: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`tribeId_count` of type `Int!`
+  """
+  tribeId_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`type_count` of type `Int!`
+  """
+  type_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt_count` of type `Int!`
+  """
+  updatedAt_count: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt_min` of type `Timestamp`
+  """
+  updatedAt_min: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `ChatThread`.`updatedAt_max` of type `Timestamp`
+  """
+  updatedAt_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Comment'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Comment_Data {
+  """
+  ✨ Generated from Field `Comment`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Comment`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `Comment`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: String
+  """
+  ✨ `_expr` server value variant of `authorBusinessPageId` (✨ Generated from Field `Comment`.`authorBusinessPageId` of type `String`)
+  """
+  authorBusinessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`authorUserId` of type `String`
+  """
+  authorUserId: String
+  """
+  ✨ `_expr` server value variant of `authorUserId` (✨ Generated from Field `Comment`.`authorUserId` of type `String`)
+  """
+  authorUserId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`parentId` of type `Int`
+  """
+  parentId: Int
+  """
+  ✨ `_expr` server value variant of `parentId` (✨ Generated from Field `Comment`.`parentId` of type `Int`)
+  """
+  parentId_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `parentId` (✨ Generated from Field `Comment`.`parentId` of type `Int`)
+  """
+  parentId_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`postId` of type `Int!`
+  """
+  postId: Int
+  """
+  ✨ `_expr` server value variant of `postId` (✨ Generated from Field `Comment`.`postId` of type `Int!`)
+  """
+  postId_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `postId` (✨ Generated from Field `Comment`.`postId` of type `Int!`)
+  """
+  postId_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`parent` of type `Comment`
+  """
+  parent: Comment_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`post` of type `Post!`
+  """
+  post: Post_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`user` of type `User`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`city` of type `String`
+  """
+  city: String
+  """
+  ✨ `_expr` server value variant of `city` (✨ Generated from Field `Comment`.`city` of type `String`)
+  """
+  city_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`content` of type `String!`
+  """
+  content: String
+  """
+  ✨ `_expr` server value variant of `content` (✨ Generated from Field `Comment`.`content` of type `String!`)
+  """
+  content_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `Comment`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `Comment`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `Comment`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: String
+  """
+  ✨ `_expr` server value variant of `googlePlaceId` (✨ Generated from Field `Comment`.`googlePlaceId` of type `String`)
+  """
+  googlePlaceId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`latitude` of type `Float`
+  """
+  latitude: Float
+  """
+  ✨ `_expr` server value variant of `latitude` (✨ Generated from Field `Comment`.`latitude` of type `Float`)
+  """
+  latitude_expr: Float_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `latitude` (✨ Generated from Field `Comment`.`latitude` of type `Float`)
+  """
+  latitude_update: [Float_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`locationName` of type `String`
+  """
+  locationName: String
+  """
+  ✨ `_expr` server value variant of `locationName` (✨ Generated from Field `Comment`.`locationName` of type `String`)
+  """
+  locationName_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`longitude` of type `Float`
+  """
+  longitude: Float
+  """
+  ✨ `_expr` server value variant of `longitude` (✨ Generated from Field `Comment`.`longitude` of type `Float`)
+  """
+  longitude_expr: Float_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `longitude` (✨ Generated from Field `Comment`.`longitude` of type `Float`)
+  """
+  longitude_update: [Float_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`mediaType` of type `String`
+  """
+  mediaType: String
+  """
+  ✨ `_expr` server value variant of `mediaType` (✨ Generated from Field `Comment`.`mediaType` of type `String`)
+  """
+  mediaType_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`mediaUrls` of type `[String!]`
+  """
+  mediaUrls: [String!]
+  """
+  ✨ `_update` server value variant of `mediaUrls` (✨ Generated from Field `Comment`.`mediaUrls` of type `[String!]`)
+  """
+  mediaUrls_update: [String_ListUpdate!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`planId` of type `String`
+  """
+  planId: String
+  """
+  ✨ `_expr` server value variant of `planId` (✨ Generated from Field `Comment`.`planId` of type `String`)
+  """
+  planId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Comment`.`state` of type `String`
+  """
+  state: String
+  """
+  ✨ `_expr` server value variant of `state` (✨ Generated from Field `Comment`.`state` of type `String`)
+  """
+  state_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'Comment'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Comment_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Comment_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Comment_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Comment_Filter!]
+  """
+  ✨ Generated from Field `Comment`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`authorUserId` of type `String`
+  """
+  authorUserId: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`parentId` of type `Int`
+  """
+  parentId: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`postId` of type `Int!`
+  """
+  postId: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `Comment`.`parent` of type `Comment`
+  """
+  parent: Comment_Filter
+  """
+  ✨ Generated from Field `Comment`.`post` of type `Post!`
+  """
+  post: Post_Filter
+  """
+  ✨ Generated from Field `Comment`.`user` of type `User`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `Comment`.`city` of type `String`
+  """
+  city: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`content` of type `String!`
+  """
+  content: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `Comment`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`latitude` of type `Float`
+  """
+  latitude: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`locationName` of type `String`
+  """
+  locationName: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`longitude` of type `Float`
+  """
+  longitude: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`mediaType` of type `String`
+  """
+  mediaType: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`mediaUrls` of type `[String!]`
+  """
+  mediaUrls: String_ListFilter
+  """
+  ✨ Generated from Field `Comment`.`planId` of type `String`
+  """
+  planId: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`state` of type `String`
+  """
+  state: String_Filter
+  """
+  ✨ Generated from Field `Comment`.`comments_on_parent` of type `[Comment!]!`
+  """
+  comments_on_parent: Comment_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'Comment'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Comment_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Comment_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Comment_Filter
+}
+"""
+✨ Generated having input type for table 'Comment'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Comment_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Comment_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Comment_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Comment_Having!]
+  """
+  ✨ Generated from Field `Comment`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`authorBusinessPageId_count` of type `Int!`
+  """
+  authorBusinessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`authorUserId_count` of type `Int!`
+  """
+  authorUserId_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`city_count` of type `Int!`
+  """
+  city_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`content_count` of type `Int!`
+  """
+  content_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`googlePlaceId_count` of type `Int!`
+  """
+  googlePlaceId_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`latitude_count` of type `Int!`
+  """
+  latitude_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`locationName_count` of type `Int!`
+  """
+  locationName_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`longitude_count` of type `Int!`
+  """
+  longitude_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`mediaType_count` of type `Int!`
+  """
+  mediaType_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`parentId_count` of type `Int!`
+  """
+  parentId_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`planId_count` of type `Int!`
+  """
+  planId_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`postId_count` of type `Int!`
+  """
+  postId_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`state_count` of type `Int!`
+  """
+  state_count: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`latitude_sum` of type `Float`
+  """
+  latitude_sum: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`longitude_sum` of type `Float`
+  """
+  longitude_sum: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`parentId_sum` of type `Int`
+  """
+  parentId_sum: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`postId_sum` of type `Int`
+  """
+  postId_sum: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`latitude_avg` of type `Float`
+  """
+  latitude_avg: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`longitude_avg` of type `Float`
+  """
+  longitude_avg: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`parentId_avg` of type `Float`
+  """
+  parentId_avg: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`postId_avg` of type `Float`
+  """
+  postId_avg: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `Comment`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`latitude_min` of type `Float`
+  """
+  latitude_min: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`longitude_min` of type `Float`
+  """
+  longitude_min: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`parentId_min` of type `Int`
+  """
+  parentId_min: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`postId_min` of type `Int`
+  """
+  postId_min: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `Comment`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`latitude_max` of type `Float`
+  """
+  latitude_max: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`longitude_max` of type `Float`
+  """
+  longitude_max: Float_Filter
+  """
+  ✨ Generated from Field `Comment`.`parentId_max` of type `Int`
+  """
+  parentId_max: Int_Filter
+  """
+  ✨ Generated from Field `Comment`.`postId_max` of type `Int`
+  """
+  postId_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'Comment'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Comment_Key {
+  """
+  ✨ Generated from Field `Comment`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Comment`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'Comment'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Comment_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Comment_Filter
+}
+"""
+✨ Generated order input type for table 'Comment'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Comment_Order {
+  """
+  ✨ Generated from Field `Comment`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`authorUserId` of type `String`
+  """
+  authorUserId: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`parentId` of type `Int`
+  """
+  parentId: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`postId` of type `Int!`
+  """
+  postId: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `Comment`.`parent` of type `Comment`
+  """
+  parent: Comment_Order
+  """
+  ✨ Generated from Field `Comment`.`post` of type `Post!`
+  """
+  post: Post_Order
+  """
+  ✨ Generated from Field `Comment`.`user` of type `User`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `Comment`.`city` of type `String`
+  """
+  city: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`content` of type `String!`
+  """
+  content: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`latitude` of type `Float`
+  """
+  latitude: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`locationName` of type `String`
+  """
+  locationName: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`longitude` of type `Float`
+  """
+  longitude: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`mediaType` of type `String`
+  """
+  mediaType: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`planId` of type `String`
+  """
+  planId: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`state` of type `String`
+  """
+  state: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`authorBusinessPageId_count` of type `Int!`
+  """
+  authorBusinessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`authorUserId_count` of type `Int!`
+  """
+  authorUserId_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`city_count` of type `Int!`
+  """
+  city_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`content_count` of type `Int!`
+  """
+  content_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`googlePlaceId_count` of type `Int!`
+  """
+  googlePlaceId_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`latitude_count` of type `Int!`
+  """
+  latitude_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`locationName_count` of type `Int!`
+  """
+  locationName_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`longitude_count` of type `Int!`
+  """
+  longitude_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`mediaType_count` of type `Int!`
+  """
+  mediaType_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`parentId_count` of type `Int!`
+  """
+  parentId_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`planId_count` of type `Int!`
+  """
+  planId_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`postId_count` of type `Int!`
+  """
+  postId_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`state_count` of type `Int!`
+  """
+  state_count: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`latitude_sum` of type `Float`
+  """
+  latitude_sum: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`longitude_sum` of type `Float`
+  """
+  longitude_sum: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`parentId_sum` of type `Int`
+  """
+  parentId_sum: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`postId_sum` of type `Int`
+  """
+  postId_sum: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`latitude_avg` of type `Float`
+  """
+  latitude_avg: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`longitude_avg` of type `Float`
+  """
+  longitude_avg: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`parentId_avg` of type `Float`
+  """
+  parentId_avg: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`postId_avg` of type `Float`
+  """
+  postId_avg: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`latitude_min` of type `Float`
+  """
+  latitude_min: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`longitude_min` of type `Float`
+  """
+  longitude_min: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`parentId_min` of type `Int`
+  """
+  parentId_min: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`postId_min` of type `Int`
+  """
+  postId_min: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`latitude_max` of type `Float`
+  """
+  latitude_max: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`longitude_max` of type `Float`
+  """
+  longitude_max: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`parentId_max` of type `Int`
+  """
+  parentId_max: OrderDirection
+  """
+  ✨ Generated from Field `Comment`.`postId_max` of type `Int`
+  """
+  postId_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Connection'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Connection_Data {
+  """
+  ✨ Generated from Field `Connection`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Connection`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `Connection`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPageId` of type `String`
+  """
+  followerBusinessPageId: String
+  """
+  ✨ `_expr` server value variant of `followerBusinessPageId` (✨ Generated from Field `Connection`.`followerBusinessPageId` of type `String`)
+  """
+  followerBusinessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followerUserId` of type `String`
+  """
+  followerUserId: String
+  """
+  ✨ `_expr` server value variant of `followerUserId` (✨ Generated from Field `Connection`.`followerUserId` of type `String`)
+  """
+  followerUserId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPageId` of type `String`
+  """
+  followingBusinessPageId: String
+  """
+  ✨ `_expr` server value variant of `followingBusinessPageId` (✨ Generated from Field `Connection`.`followingBusinessPageId` of type `String`)
+  """
+  followingBusinessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followingUserId` of type `String`
+  """
+  followingUserId: String
+  """
+  ✨ `_expr` server value variant of `followingUserId` (✨ Generated from Field `Connection`.`followingUserId` of type `String`)
+  """
+  followingUserId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPage` of type `BusinessPage`
+  """
+  followerBusinessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followerUser` of type `User`
+  """
+  followerUser: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPage` of type `BusinessPage`
+  """
+  followingBusinessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`followingUser` of type `User`
+  """
+  followingUser: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Connection`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `Connection`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `Connection`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `Connection`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'Connection'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Connection_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Connection_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Connection_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Connection_Filter!]
+  """
+  ✨ Generated from Field `Connection`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPageId` of type `String`
+  """
+  followerBusinessPageId: String_Filter
+  """
+  ✨ Generated from Field `Connection`.`followerUserId` of type `String`
+  """
+  followerUserId: String_Filter
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPageId` of type `String`
+  """
+  followingBusinessPageId: String_Filter
+  """
+  ✨ Generated from Field `Connection`.`followingUserId` of type `String`
+  """
+  followingUserId: String_Filter
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPage` of type `BusinessPage`
+  """
+  followerBusinessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `Connection`.`followerUser` of type `User`
+  """
+  followerUser: User_Filter
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPage` of type `BusinessPage`
+  """
+  followingBusinessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `Connection`.`followingUser` of type `User`
+  """
+  followingUser: User_Filter
+  """
+  ✨ Generated from Field `Connection`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+}
+"""
+✨ Generated first-row input type for table 'Connection'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Connection_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Connection_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Connection_Filter
+}
+"""
+✨ Generated having input type for table 'Connection'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Connection_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Connection_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Connection_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Connection_Having!]
+  """
+  ✨ Generated from Field `Connection`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPageId_count` of type `Int!`
+  """
+  followerBusinessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`followerUserId_count` of type `Int!`
+  """
+  followerUserId_count: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPageId_count` of type `Int!`
+  """
+  followingBusinessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`followingUserId_count` of type `Int!`
+  """
+  followingUserId_count: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `Connection`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `Connection`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `Connection`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `Connection`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'Connection'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Connection_Key {
+  """
+  ✨ Generated from Field `Connection`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Connection`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'Connection'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Connection_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Connection_Filter
+}
+"""
+✨ Generated order input type for table 'Connection'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Connection_Order {
+  """
+  ✨ Generated from Field `Connection`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPageId` of type `String`
+  """
+  followerBusinessPageId: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followerUserId` of type `String`
+  """
+  followerUserId: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPageId` of type `String`
+  """
+  followingBusinessPageId: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followingUserId` of type `String`
+  """
+  followingUserId: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPage` of type `BusinessPage`
+  """
+  followerBusinessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `Connection`.`followerUser` of type `User`
+  """
+  followerUser: User_Order
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPage` of type `BusinessPage`
+  """
+  followingBusinessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `Connection`.`followingUser` of type `User`
+  """
+  followingUser: User_Order
+  """
+  ✨ Generated from Field `Connection`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followerBusinessPageId_count` of type `Int!`
+  """
+  followerBusinessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followerUserId_count` of type `Int!`
+  """
+  followerUserId_count: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followingBusinessPageId_count` of type `Int!`
+  """
+  followingBusinessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`followingUserId_count` of type `Int!`
+  """
+  followingUserId_count: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `Connection`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Listing'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Listing_Data {
+  """
+  ✨ Generated from Field `Listing`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Listing`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `Listing`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Listing`.`sellerBusinessPageId` of type `String`
+  """
+  sellerBusinessPageId: String
+  """
+  ✨ `_expr` server value variant of `sellerBusinessPageId` (✨ Generated from Field `Listing`.`sellerBusinessPageId` of type `String`)
+  """
+  sellerBusinessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Listing`.`sellerUserId` of type `String`
+  """
+  sellerUserId: String
+  """
+  ✨ `_expr` server value variant of `sellerUserId` (✨ Generated from Field `Listing`.`sellerUserId` of type `String`)
+  """
+  sellerUserId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Listing`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Listing`.`user` of type `User`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Listing`.`description` of type `String`
+  """
+  description: String
+  """
+  ✨ `_expr` server value variant of `description` (✨ Generated from Field `Listing`.`description` of type `String`)
+  """
+  description_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Listing`.`price` of type `Float`
+  """
+  price: Float
+  """
+  ✨ `_expr` server value variant of `price` (✨ Generated from Field `Listing`.`price` of type `Float`)
+  """
+  price_expr: Float_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `price` (✨ Generated from Field `Listing`.`price` of type `Float`)
+  """
+  price_update: [Float_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Listing`.`title` of type `String!`
+  """
+  title: String
+  """
+  ✨ `_expr` server value variant of `title` (✨ Generated from Field `Listing`.`title` of type `String!`)
+  """
+  title_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'Listing'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Listing_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Listing_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Listing_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Listing_Filter!]
+  """
+  ✨ Generated from Field `Listing`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`sellerBusinessPageId` of type `String`
+  """
+  sellerBusinessPageId: String_Filter
+  """
+  ✨ Generated from Field `Listing`.`sellerUserId` of type `String`
+  """
+  sellerUserId: String_Filter
+  """
+  ✨ Generated from Field `Listing`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `Listing`.`user` of type `User`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `Listing`.`description` of type `String`
+  """
+  description: String_Filter
+  """
+  ✨ Generated from Field `Listing`.`price` of type `Float`
+  """
+  price: Float_Filter
+  """
+  ✨ Generated from Field `Listing`.`title` of type `String!`
+  """
+  title: String_Filter
+}
+"""
+✨ Generated first-row input type for table 'Listing'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Listing_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Listing_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Listing_Filter
+}
+"""
+✨ Generated having input type for table 'Listing'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Listing_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Listing_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Listing_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Listing_Having!]
+  """
+  ✨ Generated from Field `Listing`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`description_count` of type `Int!`
+  """
+  description_count: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`price_count` of type `Int!`
+  """
+  price_count: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`sellerBusinessPageId_count` of type `Int!`
+  """
+  sellerBusinessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`sellerUserId_count` of type `Int!`
+  """
+  sellerUserId_count: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`title_count` of type `Int!`
+  """
+  title_count: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`price_sum` of type `Float`
+  """
+  price_sum: Float_Filter
+  """
+  ✨ Generated from Field `Listing`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `Listing`.`price_avg` of type `Float`
+  """
+  price_avg: Float_Filter
+  """
+  ✨ Generated from Field `Listing`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`price_min` of type `Float`
+  """
+  price_min: Float_Filter
+  """
+  ✨ Generated from Field `Listing`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+  """
+  ✨ Generated from Field `Listing`.`price_max` of type `Float`
+  """
+  price_max: Float_Filter
+}
+"""
+✨ Generated key input type for table 'Listing'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Listing_Key {
+  """
+  ✨ Generated from Field `Listing`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Listing`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'Listing'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Listing_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Listing_Filter
+}
+"""
+✨ Generated order input type for table 'Listing'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Listing_Order {
+  """
+  ✨ Generated from Field `Listing`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`sellerBusinessPageId` of type `String`
+  """
+  sellerBusinessPageId: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`sellerUserId` of type `String`
+  """
+  sellerUserId: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `Listing`.`user` of type `User`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `Listing`.`description` of type `String`
+  """
+  description: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`price` of type `Float`
+  """
+  price: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`title` of type `String!`
+  """
+  title: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`description_count` of type `Int!`
+  """
+  description_count: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`price_count` of type `Int!`
+  """
+  price_count: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`sellerBusinessPageId_count` of type `Int!`
+  """
+  sellerBusinessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`sellerUserId_count` of type `Int!`
+  """
+  sellerUserId_count: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`title_count` of type `Int!`
+  """
+  title_count: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`price_sum` of type `Float`
+  """
+  price_sum: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`price_avg` of type `Float`
+  """
+  price_avg: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`price_min` of type `Float`
+  """
+  price_min: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+  """
+  ✨ Generated from Field `Listing`.`price_max` of type `Float`
+  """
+  price_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Post'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Post_Data {
+  """
+  ✨ Generated from Field `Post`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Post`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `Post`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: String
+  """
+  ✨ `_expr` server value variant of `authorBusinessPageId` (✨ Generated from Field `Post`.`authorBusinessPageId` of type `String`)
+  """
+  authorBusinessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`authorUserId` of type `String`
+  """
+  authorUserId: String
+  """
+  ✨ `_expr` server value variant of `authorUserId` (✨ Generated from Field `Post`.`authorUserId` of type `String`)
+  """
+  authorUserId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`tribeId` of type `String`
+  """
+  tribeId: String
+  """
+  ✨ `_expr` server value variant of `tribeId` (✨ Generated from Field `Post`.`tribeId` of type `String`)
+  """
+  tribeId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`tribe` of type `Tribe`
+  """
+  tribe: Tribe_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`user` of type `User`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`content` of type `String!`
+  """
+  content: String
+  """
+  ✨ `_expr` server value variant of `content` (✨ Generated from Field `Post`.`content` of type `String!`)
+  """
+  content_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `Post`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `Post`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `Post`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: String
+  """
+  ✨ `_expr` server value variant of `googlePlaceId` (✨ Generated from Field `Post`.`googlePlaceId` of type `String`)
+  """
+  googlePlaceId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Post`.`locationName` of type `String`
+  """
+  locationName: String
+  """
+  ✨ `_expr` server value variant of `locationName` (✨ Generated from Field `Post`.`locationName` of type `String`)
+  """
+  locationName_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'Post'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Post_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Post_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Post_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Post_Filter!]
+  """
+  ✨ Generated from Field `Post`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: String_Filter
+  """
+  ✨ Generated from Field `Post`.`authorUserId` of type `String`
+  """
+  authorUserId: String_Filter
+  """
+  ✨ Generated from Field `Post`.`tribeId` of type `String`
+  """
+  tribeId: String_Filter
+  """
+  ✨ Generated from Field `Post`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `Post`.`tribe` of type `Tribe`
+  """
+  tribe: Tribe_Filter
+  """
+  ✨ Generated from Field `Post`.`user` of type `User`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `Post`.`content` of type `String!`
+  """
+  content: String_Filter
+  """
+  ✨ Generated from Field `Post`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `Post`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: String_Filter
+  """
+  ✨ Generated from Field `Post`.`locationName` of type `String`
+  """
+  locationName: String_Filter
+  """
+  ✨ Generated from Field `Post`.`comments_on_post` of type `[Comment!]!`
+  """
+  comments_on_post: Comment_ListFilter
+  """
+  ✨ Generated from Field `Post`.`postLikes_on_post` of type `[PostLike!]!`
+  """
+  postLikes_on_post: PostLike_ListFilter
+  """
+  ✨ Generated from Field `Post`.`reposts_on_post` of type `[Repost!]!`
+  """
+  reposts_on_post: Repost_ListFilter
+  """
+  ✨ Generated from Field `Post`.`users_via_PostLike` of type `[User!]!`
+  """
+  users_via_PostLike: User_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'Post'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Post_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Post_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Post_Filter
+}
+"""
+✨ Generated having input type for table 'Post'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Post_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Post_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Post_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Post_Having!]
+  """
+  ✨ Generated from Field `Post`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`authorBusinessPageId_count` of type `Int!`
+  """
+  authorBusinessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`authorUserId_count` of type `Int!`
+  """
+  authorUserId_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`content_count` of type `Int!`
+  """
+  content_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`googlePlaceId_count` of type `Int!`
+  """
+  googlePlaceId_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`locationName_count` of type `Int!`
+  """
+  locationName_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`tribeId_count` of type `Int!`
+  """
+  tribeId_count: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `Post`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `Post`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `Post`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `Post`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'Post'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Post_Key {
+  """
+  ✨ Generated from Field `Post`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Post`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'Post'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Post_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Post_Filter
+}
+"""
+✨ Generated order input type for table 'Post'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Post_Order {
+  """
+  ✨ Generated from Field `Post`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`authorBusinessPageId` of type `String`
+  """
+  authorBusinessPageId: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`authorUserId` of type `String`
+  """
+  authorUserId: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`tribeId` of type `String`
+  """
+  tribeId: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `Post`.`tribe` of type `Tribe`
+  """
+  tribe: Tribe_Order
+  """
+  ✨ Generated from Field `Post`.`user` of type `User`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `Post`.`content` of type `String!`
+  """
+  content: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`locationName` of type `String`
+  """
+  locationName: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`authorBusinessPageId_count` of type `Int!`
+  """
+  authorBusinessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`authorUserId_count` of type `Int!`
+  """
+  authorUserId_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`content_count` of type `Int!`
+  """
+  content_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`googlePlaceId_count` of type `Int!`
+  """
+  googlePlaceId_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`locationName_count` of type `Int!`
+  """
+  locationName_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`tribeId_count` of type `Int!`
+  """
+  tribeId_count: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `Post`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'PostLike'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input PostLike_Data {
+  """
+  ✨ Generated from Field `PostLike`.`postId` of type `Int!`
+  """
+  postId: Int
+  """
+  ✨ `_expr` server value variant of `postId` (✨ Generated from Field `PostLike`.`postId` of type `Int!`)
+  """
+  postId_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `postId` (✨ Generated from Field `PostLike`.`postId` of type `Int!`)
+  """
+  postId_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `PostLike`.`userId` of type `String!`
+  """
+  userId: String
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `PostLike`.`userId` of type `String!`)
+  """
+  userId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `PostLike`.`post` of type `Post!`
+  """
+  post: Post_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `PostLike`.`user` of type `User!`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `PostLike`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `PostLike`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `PostLike`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `PostLike`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'PostLike'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input PostLike_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [PostLike_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: PostLike_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [PostLike_Filter!]
+  """
+  ✨ Generated from Field `PostLike`.`postId` of type `Int!`
+  """
+  postId: Int_Filter
+  """
+  ✨ Generated from Field `PostLike`.`userId` of type `String!`
+  """
+  userId: String_Filter
+  """
+  ✨ Generated from Field `PostLike`.`post` of type `Post!`
+  """
+  post: Post_Filter
+  """
+  ✨ Generated from Field `PostLike`.`user` of type `User!`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `PostLike`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+}
+"""
+✨ Generated first-row input type for table 'PostLike'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input PostLike_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [PostLike_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: PostLike_Filter
+}
+"""
+✨ Generated having input type for table 'PostLike'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input PostLike_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [PostLike_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: PostLike_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [PostLike_Having!]
+  """
+  ✨ Generated from Field `PostLike`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `PostLike`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `PostLike`.`postId_count` of type `Int!`
+  """
+  postId_count: Int_Filter
+  """
+  ✨ Generated from Field `PostLike`.`userId_count` of type `Int!`
+  """
+  userId_count: Int_Filter
+  """
+  ✨ Generated from Field `PostLike`.`postId_sum` of type `Int`
+  """
+  postId_sum: Int_Filter
+  """
+  ✨ Generated from Field `PostLike`.`postId_avg` of type `Float`
+  """
+  postId_avg: Float_Filter
+  """
+  ✨ Generated from Field `PostLike`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `PostLike`.`postId_min` of type `Int`
+  """
+  postId_min: Int_Filter
+  """
+  ✨ Generated from Field `PostLike`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `PostLike`.`postId_max` of type `Int`
+  """
+  postId_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'PostLike'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input PostLike_Key {
+  """
+  ✨ Generated from Field `PostLike`.`postId` of type `Int!`
+  """
+  postId: Int
+  """
+  ✨ `_expr` server value variant of `postId` (✨ Generated from Field `PostLike`.`postId` of type `Int!`)
+  """
+  postId_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `PostLike`.`userId` of type `String!`
+  """
+  userId: String
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `PostLike`.`userId` of type `String!`)
+  """
+  userId_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'PostLike'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input PostLike_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: PostLike_Filter
+}
+"""
+✨ Generated order input type for table 'PostLike'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input PostLike_Order {
+  """
+  ✨ Generated from Field `PostLike`.`postId` of type `Int!`
+  """
+  postId: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`userId` of type `String!`
+  """
+  userId: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`post` of type `Post!`
+  """
+  post: Post_Order
+  """
+  ✨ Generated from Field `PostLike`.`user` of type `User!`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `PostLike`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`postId_count` of type `Int!`
+  """
+  postId_count: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`userId_count` of type `Int!`
+  """
+  userId_count: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`postId_sum` of type `Int`
+  """
+  postId_sum: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`postId_avg` of type `Float`
+  """
+  postId_avg: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`postId_min` of type `Int`
+  """
+  postId_min: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `PostLike`.`postId_max` of type `Int`
+  """
+  postId_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Repost'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Repost_Data {
+  """
+  ✨ Generated from Field `Repost`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Repost`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `Repost`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Repost`.`businessPageId` of type `String`
+  """
+  businessPageId: String
+  """
+  ✨ `_expr` server value variant of `businessPageId` (✨ Generated from Field `Repost`.`businessPageId` of type `String`)
+  """
+  businessPageId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Repost`.`postId` of type `Int!`
+  """
+  postId: Int
+  """
+  ✨ `_expr` server value variant of `postId` (✨ Generated from Field `Repost`.`postId` of type `Int!`)
+  """
+  postId_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `postId` (✨ Generated from Field `Repost`.`postId` of type `Int!`)
+  """
+  postId_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Repost`.`userId` of type `String`
+  """
+  userId: String
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `Repost`.`userId` of type `String`)
+  """
+  userId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Repost`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Repost`.`post` of type `Post!`
+  """
+  post: Post_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Repost`.`user` of type `User`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Repost`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `Repost`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `Repost`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `Repost`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!] @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'Repost'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Repost_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Repost_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Repost_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Repost_Filter!]
+  """
+  ✨ Generated from Field `Repost`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`businessPageId` of type `String`
+  """
+  businessPageId: String_Filter
+  """
+  ✨ Generated from Field `Repost`.`postId` of type `Int!`
+  """
+  postId: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`userId` of type `String`
+  """
+  userId: String_Filter
+  """
+  ✨ Generated from Field `Repost`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Filter
+  """
+  ✨ Generated from Field `Repost`.`post` of type `Post!`
+  """
+  post: Post_Filter
+  """
+  ✨ Generated from Field `Repost`.`user` of type `User`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `Repost`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+}
+"""
+✨ Generated first-row input type for table 'Repost'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Repost_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Repost_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Repost_Filter
+}
+"""
+✨ Generated having input type for table 'Repost'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Repost_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Repost_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Repost_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Repost_Having!]
+  """
+  ✨ Generated from Field `Repost`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`businessPageId_count` of type `Int!`
+  """
+  businessPageId_count: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`postId_count` of type `Int!`
+  """
+  postId_count: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`userId_count` of type `Int!`
+  """
+  userId_count: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`postId_sum` of type `Int`
+  """
+  postId_sum: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `Repost`.`postId_avg` of type `Float`
+  """
+  postId_avg: Float_Filter
+  """
+  ✨ Generated from Field `Repost`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `Repost`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`postId_min` of type `Int`
+  """
+  postId_min: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `Repost`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+  """
+  ✨ Generated from Field `Repost`.`postId_max` of type `Int`
+  """
+  postId_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'Repost'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Repost_Key {
+  """
+  ✨ Generated from Field `Repost`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Repost`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'Repost'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Repost_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Repost_Filter
+}
+"""
+✨ Generated order input type for table 'Repost'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Repost_Order {
+  """
+  ✨ Generated from Field `Repost`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`businessPageId` of type `String`
+  """
+  businessPageId: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`postId` of type `Int!`
+  """
+  postId: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`userId` of type `String`
+  """
+  userId: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`businessPage` of type `BusinessPage`
+  """
+  businessPage: BusinessPage_Order
+  """
+  ✨ Generated from Field `Repost`.`post` of type `Post!`
+  """
+  post: Post_Order
+  """
+  ✨ Generated from Field `Repost`.`user` of type `User`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `Repost`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`businessPageId_count` of type `Int!`
+  """
+  businessPageId_count: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`postId_count` of type `Int!`
+  """
+  postId_count: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`userId_count` of type `Int!`
+  """
+  userId_count: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`postId_sum` of type `Int`
+  """
+  postId_sum: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`postId_avg` of type `Float`
+  """
+  postId_avg: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`postId_min` of type `Int`
+  """
+  postId_min: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+  """
+  ✨ Generated from Field `Repost`.`postId_max` of type `Int`
+  """
+  postId_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Spot'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Spot_Data {
+  """
+  ✨ Generated from Field `Spot`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Spot`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `id` (✨ Generated from Field `Spot`.`id` of type `Int!`)
+  """
+  id_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Spot`.`userId` of type `String!`
+  """
+  userId: String
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `Spot`.`userId` of type `String!`)
+  """
+  userId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Spot`.`user` of type `User!`
+  """
+  user: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Spot`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: String
+  """
+  ✨ `_expr` server value variant of `googlePlaceId` (✨ Generated from Field `Spot`.`googlePlaceId` of type `String`)
+  """
+  googlePlaceId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Spot`.`name` of type `String!`
+  """
+  name: String
+  """
+  ✨ `_expr` server value variant of `name` (✨ Generated from Field `Spot`.`name` of type `String!`)
+  """
+  name_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Spot`.`notes` of type `String`
+  """
+  notes: String
+  """
+  ✨ `_expr` server value variant of `notes` (✨ Generated from Field `Spot`.`notes` of type `String`)
+  """
+  notes_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'Spot'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Spot_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Spot_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Spot_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Spot_Filter!]
+  """
+  ✨ Generated from Field `Spot`.`id` of type `Int!`
+  """
+  id: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`userId` of type `String!`
+  """
+  userId: String_Filter
+  """
+  ✨ Generated from Field `Spot`.`user` of type `User!`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `Spot`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: String_Filter
+  """
+  ✨ Generated from Field `Spot`.`name` of type `String!`
+  """
+  name: String_Filter
+  """
+  ✨ Generated from Field `Spot`.`notes` of type `String`
+  """
+  notes: String_Filter
+}
+"""
+✨ Generated first-row input type for table 'Spot'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Spot_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Spot_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Spot_Filter
+}
+"""
+✨ Generated having input type for table 'Spot'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Spot_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Spot_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Spot_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Spot_Having!]
+  """
+  ✨ Generated from Field `Spot`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`googlePlaceId_count` of type `Int!`
+  """
+  googlePlaceId_count: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`name_count` of type `Int!`
+  """
+  name_count: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`notes_count` of type `Int!`
+  """
+  notes_count: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`userId_count` of type `Int!`
+  """
+  userId_count: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`id_sum` of type `Int`
+  """
+  id_sum: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`id_avg` of type `Float`
+  """
+  id_avg: Float_Filter
+  """
+  ✨ Generated from Field `Spot`.`id_min` of type `Int`
+  """
+  id_min: Int_Filter
+  """
+  ✨ Generated from Field `Spot`.`id_max` of type `Int`
+  """
+  id_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'Spot'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Spot_Key {
+  """
+  ✨ Generated from Field `Spot`.`id` of type `Int!`
+  """
+  id: Int
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Spot`.`id` of type `Int!`)
+  """
+  id_expr: Int_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'Spot'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Spot_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Spot_Filter
+}
+"""
+✨ Generated order input type for table 'Spot'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Spot_Order {
+  """
+  ✨ Generated from Field `Spot`.`id` of type `Int!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`userId` of type `String!`
+  """
+  userId: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`user` of type `User!`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `Spot`.`googlePlaceId` of type `String`
+  """
+  googlePlaceId: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`name` of type `String!`
+  """
+  name: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`notes` of type `String`
+  """
+  notes: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`googlePlaceId_count` of type `Int!`
+  """
+  googlePlaceId_count: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`name_count` of type `Int!`
+  """
+  name_count: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`notes_count` of type `Int!`
+  """
+  notes_count: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`userId_count` of type `Int!`
+  """
+  userId_count: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`id_sum` of type `Int`
+  """
+  id_sum: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`id_avg` of type `Float`
+  """
+  id_avg: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`id_min` of type `Int`
+  """
+  id_min: OrderDirection
+  """
+  ✨ Generated from Field `Spot`.`id_max` of type `Int`
+  """
+  id_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Tribe'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Tribe_Data {
+  """
+  ✨ Generated from Field `Tribe`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Tribe`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Tribe`.`creatorId` of type `String!`
+  """
+  creatorId: String
+  """
+  ✨ `_expr` server value variant of `creatorId` (✨ Generated from Field `Tribe`.`creatorId` of type `String!`)
+  """
+  creatorId_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Tribe`.`creator` of type `User!`
+  """
+  creator: User_Key @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Tribe`.`description` of type `String`
+  """
+  description: String
+  """
+  ✨ `_expr` server value variant of `description` (✨ Generated from Field `Tribe`.`description` of type `String`)
+  """
+  description_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `Tribe`.`name` of type `String!`
+  """
+  name: String
+  """
+  ✨ `_expr` server value variant of `name` (✨ Generated from Field `Tribe`.`name` of type `String!`)
+  """
+  name_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'Tribe'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Tribe_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Tribe_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Tribe_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Tribe_Filter!]
+  """
+  ✨ Generated from Field `Tribe`.`id` of type `String!`
+  """
+  id: String_Filter
+  """
+  ✨ Generated from Field `Tribe`.`creatorId` of type `String!`
+  """
+  creatorId: String_Filter
+  """
+  ✨ Generated from Field `Tribe`.`creator` of type `User!`
+  """
+  creator: User_Filter
+  """
+  ✨ Generated from Field `Tribe`.`description` of type `String`
+  """
+  description: String_Filter
+  """
+  ✨ Generated from Field `Tribe`.`name` of type `String!`
+  """
+  name: String_Filter
+  """
+  ✨ Generated from Field `Tribe`.`chatThreads_on_tribe` of type `[ChatThread!]!`
+  """
+  chatThreads_on_tribe: ChatThread_ListFilter
+  """
+  ✨ Generated from Field `Tribe`.`posts_on_tribe` of type `[Post!]!`
+  """
+  posts_on_tribe: Post_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'Tribe'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Tribe_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Tribe_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Tribe_Filter
+}
+"""
+✨ Generated having input type for table 'Tribe'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Tribe_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Tribe_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Tribe_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Tribe_Having!]
+  """
+  ✨ Generated from Field `Tribe`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Tribe`.`creatorId_count` of type `Int!`
+  """
+  creatorId_count: Int_Filter
+  """
+  ✨ Generated from Field `Tribe`.`description_count` of type `Int!`
+  """
+  description_count: Int_Filter
+  """
+  ✨ Generated from Field `Tribe`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Tribe`.`name_count` of type `Int!`
+  """
+  name_count: Int_Filter
+}
+"""
+✨ Generated key input type for table 'Tribe'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Tribe_Key {
+  """
+  ✨ Generated from Field `Tribe`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Tribe`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'Tribe'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Tribe_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Tribe_Filter
+}
+"""
+✨ Generated order input type for table 'Tribe'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Tribe_Order {
+  """
+  ✨ Generated from Field `Tribe`.`id` of type `String!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`creatorId` of type `String!`
+  """
+  creatorId: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`creator` of type `User!`
+  """
+  creator: User_Order
+  """
+  ✨ Generated from Field `Tribe`.`description` of type `String`
+  """
+  description: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`name` of type `String!`
+  """
+  name: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`creatorId_count` of type `Int!`
+  """
+  creatorId_count: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`description_count` of type `Int!`
+  """
+  description_count: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Tribe`.`name_count` of type `Int!`
+  """
+  name_count: OrderDirection
+}
+"""
+✨ Generated data input type for table 'User'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input User_Data {
+  """
+  ✨ Generated from Field `User`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `User`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `User`.`authTier` of type `Int`
+  """
+  authTier: Int
+  """
+  ✨ `_expr` server value variant of `authTier` (✨ Generated from Field `User`.`authTier` of type `Int`)
+  """
+  authTier_expr: Int_Expr @fdc_forbiddenInVariables
+  """
+  ✨ `_update` server value variant of `authTier` (✨ Generated from Field `User`.`authTier` of type `Int`)
+  """
+  authTier_update: [Int_Update!] @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `User`.`email` of type `String`
+  """
+  email: String
+  """
+  ✨ `_expr` server value variant of `email` (✨ Generated from Field `User`.`email` of type `String`)
+  """
+  email_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `User`.`name` of type `String`
+  """
+  name: String
+  """
+  ✨ `_expr` server value variant of `name` (✨ Generated from Field `User`.`name` of type `String`)
+  """
+  name_expr: String_Expr @fdc_forbiddenInVariables
+  """
+  ✨ Generated from Field `User`.`username` of type `String`
+  """
+  username: String
+  """
+  ✨ `_expr` server value variant of `username` (✨ Generated from Field `User`.`username` of type `String`)
+  """
+  username_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated filter input type for table 'User'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input User_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [User_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: User_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [User_Filter!]
+  """
+  ✨ Generated from Field `User`.`id` of type `String!`
+  """
+  id: String_Filter
+  """
+  ✨ Generated from Field `User`.`authTier` of type `Int`
+  """
+  authTier: Int_Filter
+  """
+  ✨ Generated from Field `User`.`email` of type `String`
+  """
+  email: String_Filter
+  """
+  ✨ Generated from Field `User`.`name` of type `String`
+  """
+  name: String_Filter
+  """
+  ✨ Generated from Field `User`.`username` of type `String`
+  """
+  username: String_Filter
+  """
+  ✨ Generated from Field `User`.`businessPages_on_owner` of type `[BusinessPage!]!`
+  """
+  businessPages_on_owner: BusinessPage_ListFilter
+  """
+  ✨ Generated from Field `User`.`businessRoles_on_user` of type `[BusinessRole!]!`
+  """
+  businessRoles_on_user: BusinessRole_ListFilter
+  """
+  ✨ Generated from Field `User`.`chatMessages_on_user` of type `[ChatMessage!]!`
+  """
+  chatMessages_on_user: ChatMessage_ListFilter
+  """
+  ✨ Generated from Field `User`.`chatParticipants_on_user` of type `[ChatParticipant!]!`
+  """
+  chatParticipants_on_user: ChatParticipant_ListFilter
+  """
+  ✨ Generated from Field `User`.`comments_on_user` of type `[Comment!]!`
+  """
+  comments_on_user: Comment_ListFilter
+  """
+  ✨ Generated from Field `User`.`connections_on_followerUser` of type `[Connection!]!`
+  """
+  connections_on_followerUser: Connection_ListFilter
+  """
+  ✨ Generated from Field `User`.`connections_on_followingUser` of type `[Connection!]!`
+  """
+  connections_on_followingUser: Connection_ListFilter
+  """
+  ✨ Generated from Field `User`.`listings_on_user` of type `[Listing!]!`
+  """
+  listings_on_user: Listing_ListFilter
+  """
+  ✨ Generated from Field `User`.`posts_on_user` of type `[Post!]!`
+  """
+  posts_on_user: Post_ListFilter
+  """
+  ✨ Generated from Field `User`.`postLikes_on_user` of type `[PostLike!]!`
+  """
+  postLikes_on_user: PostLike_ListFilter
+  """
+  ✨ Generated from Field `User`.`reposts_on_user` of type `[Repost!]!`
+  """
+  reposts_on_user: Repost_ListFilter
+  """
+  ✨ Generated from Field `User`.`spots_on_user` of type `[Spot!]!`
+  """
+  spots_on_user: Spot_ListFilter
+  """
+  ✨ Generated from Field `User`.`tribes_on_creator` of type `[Tribe!]!`
+  """
+  tribes_on_creator: Tribe_ListFilter
+  """
+  ✨ Generated from Field `User`.`posts_via_PostLike` of type `[Post!]!`
+  """
+  posts_via_PostLike: Post_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'User'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input User_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [User_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: User_Filter
+}
+"""
+✨ Generated having input type for table 'User'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input User_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [User_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: User_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [User_Having!]
+  """
+  ✨ Generated from Field `User`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`authTier_count` of type `Int!`
+  """
+  authTier_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`email_count` of type `Int!`
+  """
+  email_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`name_count` of type `Int!`
+  """
+  name_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`username_count` of type `Int!`
+  """
+  username_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`authTier_sum` of type `Int`
+  """
+  authTier_sum: Int_Filter
+  """
+  ✨ Generated from Field `User`.`authTier_avg` of type `Float`
+  """
+  authTier_avg: Float_Filter
+  """
+  ✨ Generated from Field `User`.`authTier_min` of type `Int`
+  """
+  authTier_min: Int_Filter
+  """
+  ✨ Generated from Field `User`.`authTier_max` of type `Int`
+  """
+  authTier_max: Int_Filter
+}
+"""
+✨ Generated key input type for table 'User'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input User_Key {
+  """
+  ✨ Generated from Field `User`.`id` of type `String!`
+  """
+  id: String
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `User`.`id` of type `String!`)
+  """
+  id_expr: String_Expr @fdc_forbiddenInVariables
+}
+"""
+✨ Generated list filter input type for table 'User'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input User_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: User_Filter
+}
+"""
+✨ Generated order input type for table 'User'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input User_Order {
+  """
+  ✨ Generated from Field `User`.`id` of type `String!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `User`.`authTier` of type `Int`
+  """
+  authTier: OrderDirection
+  """
+  ✨ Generated from Field `User`.`email` of type `String`
+  """
+  email: OrderDirection
+  """
+  ✨ Generated from Field `User`.`name` of type `String`
+  """
+  name: OrderDirection
+  """
+  ✨ Generated from Field `User`.`username` of type `String`
+  """
+  username: OrderDirection
+  """
+  ✨ Generated from Field `User`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`authTier_count` of type `Int!`
+  """
+  authTier_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`email_count` of type `Int!`
+  """
+  email_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`name_count` of type `Int!`
+  """
+  name_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`username_count` of type `Int!`
+  """
+  username_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`authTier_sum` of type `Int`
+  """
+  authTier_sum: OrderDirection
+  """
+  ✨ Generated from Field `User`.`authTier_avg` of type `Float`
+  """
+  authTier_avg: OrderDirection
+  """
+  ✨ Generated from Field `User`.`authTier_min` of type `Int`
+  """
+  authTier_min: OrderDirection
+  """
+  ✨ Generated from Field `User`.`authTier_max` of type `Int`
+  """
+  authTier_max: OrderDirection
+}

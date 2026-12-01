@@ -1,0 +1,69 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+functions/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+*.log
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local env files
+.env
+.env*
+*.env
+!.env.example
+!.env.template
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Firebase / Google Cloud
+service-account-file.json
+scripts/.secrets.local.json
+service-account-file.b64
+service-account-file-base64.b64
+firebase-debug.log
+sa.json
+.firebase/
+
+# Development artifacts
+.modified
+gmaps_api_test.js
+.temp-service-account.json
+.antigravitycli/
+# local credentials
+.env*
+!.env.example
+service-account*.json
+sa.json
+service.json
+.firebaserc
+
+# generated service worker
+public/sw.js
+public/workbox-*.js

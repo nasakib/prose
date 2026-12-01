@@ -1,0 +1,3 @@
+[allowlist]
+description = "Firebase web configuration is public by design"
+paths = ["""apphosting\.yaml"""]

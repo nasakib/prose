@@ -1,0 +1,7 @@
+System Requirement: You are Gemini 3.1 High. Use the Spotlight Local Prompt Template C (Refactoring). Focus on security, strict typing, and architectural integrity.
+
+Execute Phase 1 of the Spotlight Local update plan to resolve P0 security gaps:
+
+1. **Standardize Auth Wrapper:** Create a new file at `src/lib/authed-action.ts`. Implement a generic higher-order function `authedAction<T>` that accepts an `idToken` (string), verifies it using `verifyIdToken` from `@/lib/server-auth.ts`, and passes the decoded `userId` into the wrapped server action. Include robust error handling.
+2. **Secure Calendar Actions:** Open `src/app/calendar/actions.ts`. Refactor all mutating actions to use the new `authedAction` wrapper. Replace raw `userId` parameters with proper token verification to patch the P0 vulnerability.
+3. **Secure Business Actions:** Audit `src/app/business/*/actions.ts` (specifically targeting dashboards, ads, and offerings). Wrap the mutating endpoints using `authedAction` to ensure strict, consistent token verification across the app.

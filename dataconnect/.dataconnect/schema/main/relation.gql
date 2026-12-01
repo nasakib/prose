@@ -1,0 +1,2640 @@
+extend type BusinessPage {
+  """
+  ✨ List `BusinessRole` objects in a one-to-many relationship (where `BusinessRole`.`businessPage` is this object).
+  """
+  businessRoles_on_businessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: BusinessRole_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [BusinessRole_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: BusinessRole_Having
+  ): [BusinessRole!]! @fdc_generated(from: "BusinessRole.businessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `ChatMessage` objects in a one-to-many relationship (where `ChatMessage`.`businessPage` is this object).
+  """
+  chatMessages_on_businessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatMessage_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatMessage_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatMessage_Having
+  ): [ChatMessage!]! @fdc_generated(from: "ChatMessage.businessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `ChatParticipant` objects in a one-to-many relationship (where `ChatParticipant`.`businessPage` is this object).
+  """
+  chatParticipants_on_businessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatParticipant_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatParticipant_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatParticipant_Having
+  ): [ChatParticipant!]! @fdc_generated(from: "ChatParticipant.businessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Comment` objects in a one-to-many relationship (where `Comment`.`businessPage` is this object).
+  """
+  comments_on_businessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Comment_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Comment_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Comment_Having
+  ): [Comment!]! @fdc_generated(from: "Comment.businessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Connection` objects in a one-to-many relationship (where `Connection`.`followerBusinessPage` is this object).
+  """
+  connections_on_followerBusinessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Connection_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Connection_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Connection_Having
+  ): [Connection!]! @fdc_generated(from: "Connection.followerBusinessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Connection` objects in a one-to-many relationship (where `Connection`.`followingBusinessPage` is this object).
+  """
+  connections_on_followingBusinessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Connection_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Connection_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Connection_Having
+  ): [Connection!]! @fdc_generated(from: "Connection.followingBusinessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Listing` objects in a one-to-many relationship (where `Listing`.`businessPage` is this object).
+  """
+  listings_on_businessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Listing_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Listing_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Listing_Having
+  ): [Listing!]! @fdc_generated(from: "Listing.businessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Post` objects in a one-to-many relationship (where `Post`.`businessPage` is this object).
+  """
+  posts_on_businessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Post_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Post_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Post_Having
+  ): [Post!]! @fdc_generated(from: "Post.businessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Repost` objects in a one-to-many relationship (where `Repost`.`businessPage` is this object).
+  """
+  reposts_on_businessPage(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Repost_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Repost_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Repost_Having
+  ): [Repost!]! @fdc_generated(from: "Repost.businessPage", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "BusinessPage", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `BusinessPage` table.
+  """
+  _count: Int! @fdc_generated(from: "BusinessPage.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessPage` table where the `authTier` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authTier_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessPage.authTier", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessPage` table where the `description` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  description_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessPage.description", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessPage` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessPage.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessPage` table where the `name` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  name_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessPage.name", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessPage` table where the `ownerId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  ownerId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessPage.ownerId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessPage` table where the `username` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  username_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessPage.username", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `authTier` field in the `BusinessPage` table.
+  """
+  authTier_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "BusinessPage.authTier", purpose: QUERY_SUM)
+  """
+  ✨ Average the `authTier` field in the `BusinessPage` table.
+  """
+  authTier_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "BusinessPage.authTier", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `authTier` field in the `BusinessPage` table.
+  """
+  authTier_min: Int @fdc_generated(from: "BusinessPage.authTier", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `authTier` field in the `BusinessPage` table.
+  """
+  authTier_max: Int @fdc_generated(from: "BusinessPage.authTier", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "BusinessPage.id", purpose: ENTITY_ID)
+}
+extend type BusinessRole {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "BusinessRole", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `BusinessRole` table.
+  """
+  _count: Int! @fdc_generated(from: "BusinessRole.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessRole` table where the `businessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  businessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessRole.businessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessRole` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessRole.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessRole` table where the `role` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  role_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessRole.role", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `BusinessRole` table where the `userId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  userId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessRole.userId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `BusinessRole` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "BusinessRole.id", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `BusinessRole` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "BusinessRole.id", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `id` field in the `BusinessRole` table.
+  """
+  id_min: Int @fdc_generated(from: "BusinessRole.id", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `id` field in the `BusinessRole` table.
+  """
+  id_max: Int @fdc_generated(from: "BusinessRole.id", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "BusinessRole.id", purpose: ENTITY_ID)
+}
+extend type ChatMessage {
+  """
+  ✨ List `ChatMessage` objects in a one-to-many relationship (where `ChatMessage`.`replyTo` is this object).
+  """
+  chatMessages_on_replyTo(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatMessage_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatMessage_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatMessage_Having
+  ): [ChatMessage!]! @fdc_generated(from: "ChatMessage.replyTo", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "ChatMessage", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table.
+  """
+  _count: Int! @fdc_generated(from: "ChatMessage.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table where the `authorBusinessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authorBusinessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage.authorBusinessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table where the `authorUserId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authorUserId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage.authorUserId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table where the `content` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  content_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage.content", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table where the `replyToId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  replyToId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage.replyToId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatMessage` table where the `threadId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  threadId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage.threadId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `ChatMessage` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "ChatMessage.id", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `replyToId` field in the `ChatMessage` table.
+  """
+  replyToId_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "ChatMessage.replyToId", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `ChatMessage` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "ChatMessage.id", purpose: QUERY_AVG)
+  """
+  ✨ Average the `replyToId` field in the `ChatMessage` table.
+  """
+  replyToId_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "ChatMessage.replyToId", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `ChatMessage` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "ChatMessage.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `id` field in the `ChatMessage` table.
+  """
+  id_min: Int @fdc_generated(from: "ChatMessage.id", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `replyToId` field in the `ChatMessage` table.
+  """
+  replyToId_min: Int @fdc_generated(from: "ChatMessage.replyToId", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `ChatMessage` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "ChatMessage.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `id` field in the `ChatMessage` table.
+  """
+  id_max: Int @fdc_generated(from: "ChatMessage.id", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `replyToId` field in the `ChatMessage` table.
+  """
+  replyToId_max: Int @fdc_generated(from: "ChatMessage.replyToId", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "ChatMessage.id", purpose: ENTITY_ID)
+}
+extend type ChatParticipant {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "ChatParticipant", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `ChatParticipant` table.
+  """
+  _count: Int! @fdc_generated(from: "ChatParticipant.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatParticipant` table where the `businessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  businessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatParticipant.businessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatParticipant` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatParticipant.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatParticipant` table where the `joinedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  joinedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatParticipant.joinedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatParticipant` table where the `threadId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  threadId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatParticipant.threadId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatParticipant` table where the `userId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  userId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatParticipant.userId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `ChatParticipant` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "ChatParticipant.id", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `ChatParticipant` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "ChatParticipant.id", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `id` field in the `ChatParticipant` table.
+  """
+  id_min: Int @fdc_generated(from: "ChatParticipant.id", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `joinedAt` field in the `ChatParticipant` table.
+  """
+  joinedAt_min: Timestamp @fdc_generated(from: "ChatParticipant.joinedAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `id` field in the `ChatParticipant` table.
+  """
+  id_max: Int @fdc_generated(from: "ChatParticipant.id", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `joinedAt` field in the `ChatParticipant` table.
+  """
+  joinedAt_max: Timestamp @fdc_generated(from: "ChatParticipant.joinedAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "ChatParticipant.id", purpose: ENTITY_ID)
+}
+extend type ChatThread {
+  """
+  ✨ List `ChatMessage` objects in a one-to-many relationship (where `ChatMessage`.`thread` is this object).
+  """
+  chatMessages_on_thread(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatMessage_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatMessage_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatMessage_Having
+  ): [ChatMessage!]! @fdc_generated(from: "ChatMessage.thread", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `ChatParticipant` objects in a one-to-many relationship (where `ChatParticipant`.`thread` is this object).
+  """
+  chatParticipants_on_thread(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatParticipant_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatParticipant_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatParticipant_Having
+  ): [ChatParticipant!]! @fdc_generated(from: "ChatParticipant.thread", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "ChatThread", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `ChatThread` table.
+  """
+  _count: Int! @fdc_generated(from: "ChatThread.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatThread` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatThread.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatThread` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatThread.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatThread` table where the `tribeId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tribeId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatThread.tribeId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatThread` table where the `type` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  type_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatThread.type", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `ChatThread` table where the `updatedAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  updatedAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "ChatThread.updatedAt", purpose: QUERY_COUNT)
+  """
+  ✨ Minimum of the `createdAt` field in the `ChatThread` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "ChatThread.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `updatedAt` field in the `ChatThread` table.
+  """
+  updatedAt_min: Timestamp @fdc_generated(from: "ChatThread.updatedAt", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `ChatThread` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "ChatThread.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `updatedAt` field in the `ChatThread` table.
+  """
+  updatedAt_max: Timestamp @fdc_generated(from: "ChatThread.updatedAt", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "ChatThread.id", purpose: ENTITY_ID)
+}
+extend type Comment {
+  """
+  ✨ List `Comment` objects in a one-to-many relationship (where `Comment`.`parent` is this object).
+  """
+  comments_on_parent(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Comment_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Comment_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Comment_Having
+  ): [Comment!]! @fdc_generated(from: "Comment.parent", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Comment", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Comment` table.
+  """
+  _count: Int! @fdc_generated(from: "Comment.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `authorBusinessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authorBusinessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.authorBusinessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `authorUserId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authorUserId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.authorUserId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `city` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  city_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.city", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `content` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  content_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.content", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `googlePlaceId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  googlePlaceId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.googlePlaceId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `latitude` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  latitude_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.latitude", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `locationName` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  locationName_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.locationName", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `longitude` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  longitude_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.longitude", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `mediaType` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  mediaType_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.mediaType", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `parentId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  parentId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.parentId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `planId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  planId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.planId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `postId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  postId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.postId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Comment` table where the `state` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  state_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Comment.state", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `Comment` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Comment.id", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `latitude` field in the `Comment` table.
+  """
+  latitude_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Comment.latitude", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `longitude` field in the `Comment` table.
+  """
+  longitude_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Comment.longitude", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `parentId` field in the `Comment` table.
+  """
+  parentId_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Comment.parentId", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `postId` field in the `Comment` table.
+  """
+  postId_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Comment.postId", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `Comment` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Comment.id", purpose: QUERY_AVG)
+  """
+  ✨ Average the `latitude` field in the `Comment` table.
+  """
+  latitude_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Comment.latitude", purpose: QUERY_AVG)
+  """
+  ✨ Average the `longitude` field in the `Comment` table.
+  """
+  longitude_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Comment.longitude", purpose: QUERY_AVG)
+  """
+  ✨ Average the `parentId` field in the `Comment` table.
+  """
+  parentId_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Comment.parentId", purpose: QUERY_AVG)
+  """
+  ✨ Average the `postId` field in the `Comment` table.
+  """
+  postId_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Comment.postId", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Comment` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Comment.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `id` field in the `Comment` table.
+  """
+  id_min: Int @fdc_generated(from: "Comment.id", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `latitude` field in the `Comment` table.
+  """
+  latitude_min: Float @fdc_generated(from: "Comment.latitude", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `longitude` field in the `Comment` table.
+  """
+  longitude_min: Float @fdc_generated(from: "Comment.longitude", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `parentId` field in the `Comment` table.
+  """
+  parentId_min: Int @fdc_generated(from: "Comment.parentId", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `postId` field in the `Comment` table.
+  """
+  postId_min: Int @fdc_generated(from: "Comment.postId", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Comment` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Comment.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `id` field in the `Comment` table.
+  """
+  id_max: Int @fdc_generated(from: "Comment.id", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `latitude` field in the `Comment` table.
+  """
+  latitude_max: Float @fdc_generated(from: "Comment.latitude", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `longitude` field in the `Comment` table.
+  """
+  longitude_max: Float @fdc_generated(from: "Comment.longitude", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `parentId` field in the `Comment` table.
+  """
+  parentId_max: Int @fdc_generated(from: "Comment.parentId", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `postId` field in the `Comment` table.
+  """
+  postId_max: Int @fdc_generated(from: "Comment.postId", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Comment.id", purpose: ENTITY_ID)
+}
+extend type Connection {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Connection", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Connection` table.
+  """
+  _count: Int! @fdc_generated(from: "Connection.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Connection` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Connection.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Connection` table where the `followerBusinessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  followerBusinessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Connection.followerBusinessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Connection` table where the `followerUserId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  followerUserId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Connection.followerUserId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Connection` table where the `followingBusinessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  followingBusinessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Connection.followingBusinessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Connection` table where the `followingUserId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  followingUserId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Connection.followingUserId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Connection` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Connection.id", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `Connection` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Connection.id", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `Connection` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Connection.id", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Connection` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Connection.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `id` field in the `Connection` table.
+  """
+  id_min: Int @fdc_generated(from: "Connection.id", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Connection` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Connection.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `id` field in the `Connection` table.
+  """
+  id_max: Int @fdc_generated(from: "Connection.id", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Connection.id", purpose: ENTITY_ID)
+}
+extend type Listing {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Listing", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Listing` table.
+  """
+  _count: Int! @fdc_generated(from: "Listing.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Listing` table where the `description` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  description_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Listing.description", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Listing` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Listing.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Listing` table where the `price` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  price_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Listing.price", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Listing` table where the `sellerBusinessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  sellerBusinessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Listing.sellerBusinessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Listing` table where the `sellerUserId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  sellerUserId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Listing.sellerUserId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Listing` table where the `title` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  title_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Listing.title", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `Listing` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Listing.id", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `price` field in the `Listing` table.
+  """
+  price_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Listing.price", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `Listing` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Listing.id", purpose: QUERY_AVG)
+  """
+  ✨ Average the `price` field in the `Listing` table.
+  """
+  price_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Listing.price", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `id` field in the `Listing` table.
+  """
+  id_min: Int @fdc_generated(from: "Listing.id", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `price` field in the `Listing` table.
+  """
+  price_min: Float @fdc_generated(from: "Listing.price", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `id` field in the `Listing` table.
+  """
+  id_max: Int @fdc_generated(from: "Listing.id", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `price` field in the `Listing` table.
+  """
+  price_max: Float @fdc_generated(from: "Listing.price", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Listing.id", purpose: ENTITY_ID)
+}
+extend type Post {
+  """
+  ✨ List `Comment` objects in a one-to-many relationship (where `Comment`.`post` is this object).
+  """
+  comments_on_post(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Comment_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Comment_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Comment_Having
+  ): [Comment!]! @fdc_generated(from: "Comment.post", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `PostLike` objects in a one-to-many relationship (where `PostLike`.`post` is this object).
+  """
+  postLikes_on_post(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PostLike_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PostLike_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PostLike_Having
+  ): [PostLike!]! @fdc_generated(from: "PostLike.post", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Repost` objects in a one-to-many relationship (where `Repost`.`post` is this object).
+  """
+  reposts_on_post(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Repost_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Repost_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Repost_Having
+  ): [Repost!]! @fdc_generated(from: "Repost.post", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `User` objects using `PostLike` as the join table (a `PostLike` object exists where its `post` is this and its `user` is that).
+  """
+  users_via_PostLike(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PostLike_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PostLike_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PostLike_Having
+  ): [User!]! @fdc_generated(from: "PostLike", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Post", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Post` table.
+  """
+  _count: Int! @fdc_generated(from: "Post.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `authorBusinessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authorBusinessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.authorBusinessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `authorUserId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authorUserId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.authorUserId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `content` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  content_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.content", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `googlePlaceId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  googlePlaceId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.googlePlaceId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `locationName` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  locationName_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.locationName", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Post` table where the `tribeId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  tribeId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Post.tribeId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `Post` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Post.id", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `Post` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Post.id", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Post` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Post.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `id` field in the `Post` table.
+  """
+  id_min: Int @fdc_generated(from: "Post.id", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Post` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Post.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `id` field in the `Post` table.
+  """
+  id_max: Int @fdc_generated(from: "Post.id", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Post.id", purpose: ENTITY_ID)
+}
+extend type PostLike {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "PostLike", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `PostLike` table.
+  """
+  _count: Int! @fdc_generated(from: "PostLike.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PostLike` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PostLike.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PostLike` table where the `postId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  postId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PostLike.postId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `PostLike` table where the `userId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  userId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "PostLike.userId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `postId` field in the `PostLike` table.
+  """
+  postId_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "PostLike.postId", purpose: QUERY_SUM)
+  """
+  ✨ Average the `postId` field in the `PostLike` table.
+  """
+  postId_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "PostLike.postId", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `PostLike` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "PostLike.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `postId` field in the `PostLike` table.
+  """
+  postId_min: Int @fdc_generated(from: "PostLike.postId", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `PostLike` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "PostLike.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `postId` field in the `PostLike` table.
+  """
+  postId_max: Int @fdc_generated(from: "PostLike.postId", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "PostLike.postId,userId", purpose: ENTITY_ID)
+}
+extend type Repost {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Repost", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Repost` table.
+  """
+  _count: Int! @fdc_generated(from: "Repost.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Repost` table where the `businessPageId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  businessPageId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Repost.businessPageId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Repost` table where the `createdAt` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  createdAt_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Repost.createdAt", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Repost` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Repost.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Repost` table where the `postId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  postId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Repost.postId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Repost` table where the `userId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  userId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Repost.userId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `Repost` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Repost.id", purpose: QUERY_SUM)
+  """
+  ✨ Sum the `postId` field in the `Repost` table.
+  """
+  postId_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Repost.postId", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `Repost` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Repost.id", purpose: QUERY_AVG)
+  """
+  ✨ Average the `postId` field in the `Repost` table.
+  """
+  postId_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Repost.postId", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `createdAt` field in the `Repost` table.
+  """
+  createdAt_min: Timestamp @fdc_generated(from: "Repost.createdAt", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `id` field in the `Repost` table.
+  """
+  id_min: Int @fdc_generated(from: "Repost.id", purpose: QUERY_MIN)
+  """
+  ✨ Minimum of the `postId` field in the `Repost` table.
+  """
+  postId_min: Int @fdc_generated(from: "Repost.postId", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `createdAt` field in the `Repost` table.
+  """
+  createdAt_max: Timestamp @fdc_generated(from: "Repost.createdAt", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `id` field in the `Repost` table.
+  """
+  id_max: Int @fdc_generated(from: "Repost.id", purpose: QUERY_MAX)
+  """
+  ✨ Maximum of the `postId` field in the `Repost` table.
+  """
+  postId_max: Int @fdc_generated(from: "Repost.postId", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Repost.id", purpose: ENTITY_ID)
+}
+extend type Spot {
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Spot", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Spot` table.
+  """
+  _count: Int! @fdc_generated(from: "Spot.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Spot` table where the `googlePlaceId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  googlePlaceId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Spot.googlePlaceId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Spot` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Spot.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Spot` table where the `name` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  name_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Spot.name", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Spot` table where the `notes` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  notes_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Spot.notes", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Spot` table where the `userId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  userId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Spot.userId", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `id` field in the `Spot` table.
+  """
+  id_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "Spot.id", purpose: QUERY_SUM)
+  """
+  ✨ Average the `id` field in the `Spot` table.
+  """
+  id_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "Spot.id", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `id` field in the `Spot` table.
+  """
+  id_min: Int @fdc_generated(from: "Spot.id", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `id` field in the `Spot` table.
+  """
+  id_max: Int @fdc_generated(from: "Spot.id", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Spot.id", purpose: ENTITY_ID)
+}
+extend type Tribe {
+  """
+  ✨ List `ChatThread` objects in a one-to-many relationship (where `ChatThread`.`tribe` is this object).
+  """
+  chatThreads_on_tribe(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatThread_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatThread_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatThread_Having
+  ): [ChatThread!]! @fdc_generated(from: "ChatThread.tribe", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Post` objects in a one-to-many relationship (where `Post`.`tribe` is this object).
+  """
+  posts_on_tribe(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Post_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Post_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Post_Having
+  ): [Post!]! @fdc_generated(from: "Post.tribe", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "Tribe", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `Tribe` table.
+  """
+  _count: Int! @fdc_generated(from: "Tribe.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Tribe` table where the `creatorId` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  creatorId_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Tribe.creatorId", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Tribe` table where the `description` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  description_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Tribe.description", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Tribe` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Tribe.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `Tribe` table where the `name` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  name_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "Tribe.name", purpose: QUERY_COUNT)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "Tribe.id", purpose: ENTITY_ID)
+}
+extend type User {
+  """
+  ✨ List `BusinessPage` objects in a one-to-many relationship (where `BusinessPage`.`owner` is this object).
+  """
+  businessPages_on_owner(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: BusinessPage_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [BusinessPage_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: BusinessPage_Having
+  ): [BusinessPage!]! @fdc_generated(from: "BusinessPage.owner", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `BusinessRole` objects in a one-to-many relationship (where `BusinessRole`.`user` is this object).
+  """
+  businessRoles_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: BusinessRole_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [BusinessRole_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: BusinessRole_Having
+  ): [BusinessRole!]! @fdc_generated(from: "BusinessRole.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `ChatMessage` objects in a one-to-many relationship (where `ChatMessage`.`user` is this object).
+  """
+  chatMessages_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatMessage_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatMessage_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatMessage_Having
+  ): [ChatMessage!]! @fdc_generated(from: "ChatMessage.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `ChatParticipant` objects in a one-to-many relationship (where `ChatParticipant`.`user` is this object).
+  """
+  chatParticipants_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatParticipant_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatParticipant_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatParticipant_Having
+  ): [ChatParticipant!]! @fdc_generated(from: "ChatParticipant.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Comment` objects in a one-to-many relationship (where `Comment`.`user` is this object).
+  """
+  comments_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Comment_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Comment_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Comment_Having
+  ): [Comment!]! @fdc_generated(from: "Comment.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Connection` objects in a one-to-many relationship (where `Connection`.`followerUser` is this object).
+  """
+  connections_on_followerUser(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Connection_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Connection_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Connection_Having
+  ): [Connection!]! @fdc_generated(from: "Connection.followerUser", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Connection` objects in a one-to-many relationship (where `Connection`.`followingUser` is this object).
+  """
+  connections_on_followingUser(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Connection_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Connection_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Connection_Having
+  ): [Connection!]! @fdc_generated(from: "Connection.followingUser", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Listing` objects in a one-to-many relationship (where `Listing`.`user` is this object).
+  """
+  listings_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Listing_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Listing_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Listing_Having
+  ): [Listing!]! @fdc_generated(from: "Listing.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Post` objects in a one-to-many relationship (where `Post`.`user` is this object).
+  """
+  posts_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Post_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Post_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Post_Having
+  ): [Post!]! @fdc_generated(from: "Post.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `PostLike` objects in a one-to-many relationship (where `PostLike`.`user` is this object).
+  """
+  postLikes_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PostLike_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PostLike_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PostLike_Having
+  ): [PostLike!]! @fdc_generated(from: "PostLike.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Repost` objects in a one-to-many relationship (where `Repost`.`user` is this object).
+  """
+  reposts_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Repost_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Repost_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Repost_Having
+  ): [Repost!]! @fdc_generated(from: "Repost.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Spot` objects in a one-to-many relationship (where `Spot`.`user` is this object).
+  """
+  spots_on_user(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Spot_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Spot_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Spot_Having
+  ): [Spot!]! @fdc_generated(from: "Spot.user", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Tribe` objects in a one-to-many relationship (where `Tribe`.`creator` is this object).
+  """
+  tribes_on_creator(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Tribe_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Tribe_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Tribe_Having
+  ): [Tribe!]! @fdc_generated(from: "Tribe.creator", purpose: QUERY_MULTIPLE_ONE_TO_MANY)
+  """
+  ✨ List `Post` objects using `PostLike` as the join table (a `PostLike` object exists where its `user` is this and its `post` is that).
+  """
+  posts_via_PostLike(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PostLike_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PostLike_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PostLike_Having
+  ): [Post!]! @fdc_generated(from: "PostLike", purpose: QUERY_MULTIPLE_MANY_TO_MANY)
+  """
+  Implicit metadata field that cannot be written. It provides extra information about query results.
+  """
+  _metadata: _Metadata @fdc_generated(from: "User", purpose: METADATA_FIELD)
+  """
+  ✨ Count the number of rows in the `User` table.
+  """
+  _count: Int! @fdc_generated(from: "User.", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `User` table where the `authTier` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  authTier_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "User.authTier", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `User` table where the `email` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  email_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "User.email", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `User` table where the `id` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  id_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "User.id", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `User` table where the `name` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  name_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "User.name", purpose: QUERY_COUNT)
+  """
+  ✨ Count the number of rows in the `User` table where the `username` field is non-null. Pass the `distinct` argument to instead count the number of distinct values.
+  """
+  username_count(
+    """
+    Set to true to count the number of distinct values.
+    """
+    distinct: Boolean = false
+  ): Int! @fdc_generated(from: "User.username", purpose: QUERY_COUNT)
+  """
+  ✨ Sum the `authTier` field in the `User` table.
+  """
+  authTier_sum(
+    """
+    Set to true to sum the distinct values.
+    """
+    distinct: Boolean = false
+  ): Int @fdc_generated(from: "User.authTier", purpose: QUERY_SUM)
+  """
+  ✨ Average the `authTier` field in the `User` table.
+  """
+  authTier_avg(
+    """
+    Set to true to average the distinct values.
+    """
+    distinct: Boolean = false
+  ): Float @fdc_generated(from: "User.authTier", purpose: QUERY_AVG)
+  """
+  ✨ Minimum of the `authTier` field in the `User` table.
+  """
+  authTier_min: Int @fdc_generated(from: "User.authTier", purpose: QUERY_MIN)
+  """
+  ✨ Maximum of the `authTier` field in the `User` table.
+  """
+  authTier_max: Int @fdc_generated(from: "User.authTier", purpose: QUERY_MAX)
+  """
+  A generated field that is used for caching results in SDKs.
+  """
+  _id: ID! @fdc_generated(from: "User.id", purpose: ENTITY_ID)
+}

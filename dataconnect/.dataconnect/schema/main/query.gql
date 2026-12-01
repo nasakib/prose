@@ -1,0 +1,804 @@
+extend type Query {
+  """
+  ✨ Look up a single `BusinessPage` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  businessPage(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: BusinessPage_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: BusinessPage_FirstRow
+  ): BusinessPage @fdc_generated(from: "BusinessPage", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `BusinessRole` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  businessRole(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: BusinessRole_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: BusinessRole_FirstRow
+  ): BusinessRole @fdc_generated(from: "BusinessRole", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `ChatMessage` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  chatMessage(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatMessage_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatMessage_FirstRow
+  ): ChatMessage @fdc_generated(from: "ChatMessage", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `ChatParticipant` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  chatParticipant(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatParticipant_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatParticipant_FirstRow
+  ): ChatParticipant @fdc_generated(from: "ChatParticipant", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `ChatThread` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  chatThread(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatThread_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatThread_FirstRow
+  ): ChatThread @fdc_generated(from: "ChatThread", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Comment` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  comment(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Comment_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Comment_FirstRow
+  ): Comment @fdc_generated(from: "Comment", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Connection` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  connection(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Connection_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Connection_FirstRow
+  ): Connection @fdc_generated(from: "Connection", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Listing` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  listing(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Listing_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Listing_FirstRow
+  ): Listing @fdc_generated(from: "Listing", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Post` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  post(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Post_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Post_FirstRow
+  ): Post @fdc_generated(from: "Post", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `PostLike` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  postLike(
+    """
+    The key used to identify the object.
+    """
+    key: PostLike_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PostLike_FirstRow
+  ): PostLike @fdc_generated(from: "PostLike", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Repost` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  repost(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Repost_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Repost_FirstRow
+  ): Repost @fdc_generated(from: "Repost", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Spot` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  spot(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Spot_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Spot_FirstRow
+  ): Spot @fdc_generated(from: "Spot", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Tribe` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  tribe(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Tribe_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Tribe_FirstRow
+  ): Tribe @fdc_generated(from: "Tribe", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `User` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  user(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+  ): User @fdc_generated(from: "User", purpose: QUERY_SINGLE)
+  """
+  ✨ List `BusinessPage` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  businessPages(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: BusinessPage_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [BusinessPage_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: BusinessPage_Having
+  ): [BusinessPage!]! @fdc_generated(from: "BusinessPage", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `BusinessRole` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  businessRoles(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: BusinessRole_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [BusinessRole_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: BusinessRole_Having
+  ): [BusinessRole!]! @fdc_generated(from: "BusinessRole", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `ChatMessage` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  chatMessages(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatMessage_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatMessage_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatMessage_Having
+  ): [ChatMessage!]! @fdc_generated(from: "ChatMessage", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `ChatParticipant` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  chatParticipants(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatParticipant_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatParticipant_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatParticipant_Having
+  ): [ChatParticipant!]! @fdc_generated(from: "ChatParticipant", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `ChatThread` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  chatThreads(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ChatThread_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ChatThread_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ChatThread_Having
+  ): [ChatThread!]! @fdc_generated(from: "ChatThread", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Comment` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  comments(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Comment_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Comment_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Comment_Having
+  ): [Comment!]! @fdc_generated(from: "Comment", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Connection` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  connections(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Connection_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Connection_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Connection_Having
+  ): [Connection!]! @fdc_generated(from: "Connection", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Listing` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  listings(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Listing_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Listing_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Listing_Having
+  ): [Listing!]! @fdc_generated(from: "Listing", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Post` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  posts(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Post_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Post_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Post_Having
+  ): [Post!]! @fdc_generated(from: "Post", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `PostLike` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  postLikes(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: PostLike_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [PostLike_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: PostLike_Having
+  ): [PostLike!]! @fdc_generated(from: "PostLike", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Repost` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  reposts(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Repost_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Repost_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Repost_Having
+  ): [Repost!]! @fdc_generated(from: "Repost", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Spot` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  spots(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Spot_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Spot_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Spot_Having
+  ): [Spot!]! @fdc_generated(from: "Spot", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Tribe` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  tribes(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Tribe_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Tribe_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Tribe_Having
+  ): [Tribe!]! @fdc_generated(from: "Tribe", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `User` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  users(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: User_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [User_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: User_Having
+  ): [User!]! @fdc_generated(from: "User", purpose: QUERY_MULTIPLE)
+}

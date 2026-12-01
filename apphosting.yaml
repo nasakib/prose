@@ -1,0 +1,112 @@
+logging: CLOUD_LOGGING_ONLY
+runConfig:
+  minInstances: 1
+  maxInstances: 10
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 1024
+env:
+  - variable: NEXT_PUBLIC_FIREBASE_API_KEY
+    value: AIzaSyD62kQTGdydXyV2kfxyZTO0lfK5z16wdVg
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+    value: spotlight-local-4whxz.firebaseapp.com
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_FIREBASE_PROJECT_ID
+    value: spotlight-local-4whxz
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+    value: spotlight-local-4whxz.firebasestorage.app
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+    value: 373164126157
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_FIREBASE_APP_ID
+    value: 1:373164126157:web:e19e17b74da1611b809e84
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID
+    value: G-M3DNGYD9S4
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_USE_FIREBASE_EMULATORS
+    value: "false"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY
+    value: pk_live_51TNU6bK5MINo5BsN8mxQRhhx5koccAld2DAyKV3VlwyvZWZWw37iydX7cdoC1C4tOgeMeV4mS1XM3z7lNrMvhdu200C3hfWlrL
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
+    secret: GOOGLE_MAPS_API_KEY
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_GOOGLE_API_KEY
+    secret: GOOGLE_MAPS_API_KEY
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: GOOGLE_MAPS_API_KEY
+    secret: GOOGLE_MAPS_API_KEY
+  - variable: GEMINI_MODEL
+    value: gemini-2.5-flash
+  - variable: NEXT_PUBLIC_URL
+    value: https://prose.place
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: OPENWEATHERMAP_API_KEY
+    secret: OPENWEATHERMAP_API_KEY
+    availability:
+      - RUNTIME
+  - variable: NEXT_PUBLIC_MESSAGE_CONTENT_ENCRYPTION_KEY
+    secret: NEXT_PUBLIC_MESSAGE_CONTENT_ENCRYPTION_KEY
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: NEXT_PUBLIC_PREVIOUS_MESSAGE_CONTENT_ENCRYPTION_KEYS
+    secret: NEXT_PUBLIC_PREVIOUS_MESSAGE_CONTENT_ENCRYPTION_KEYS
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: VERTEX_API_KEY
+    secret: VERTEX_API_KEY
+    availability:
+      - RUNTIME
+  - variable: PINECONE_API_KEY
+    secret: PINECONE_API_KEY
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: PINECONE_POSTS_INDEX
+    value: "spotlight-local-posts"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: TICKETMASTER_API_KEY
+    secret: TICKETMASTER_API_KEY
+    availability:
+      - RUNTIME
+  - variable: TICKETMASTER_SECRET_KEY
+    secret: TICKETMASTER_SECRET_KEY
+    availability:
+      - RUNTIME
+  - variable: STRIPE_SECRET_KEY
+    secret: STRIPE_SECRET_KEY
+    availability:
+      - RUNTIME

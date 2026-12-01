@@ -1,0 +1,6 @@
+connectorId: social
+generate:
+  javascriptSdk:
+    - outputDir: ../../src/dataconnect-social-generated
+      package: "@dataconnect/social-generated"
+      packageJsonDir: ../..

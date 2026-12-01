@@ -1,0 +1,1690 @@
+extend type Mutation {
+  """
+  ✨ Insert a single `BusinessPage` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  businessPage_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: BusinessPage_Data!
+  ): BusinessPage_KeyOutput! @fdc_generated(from: "BusinessPage", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `BusinessRole` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  businessRole_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: BusinessRole_Data!
+  ): BusinessRole_KeyOutput! @fdc_generated(from: "BusinessRole", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `ChatMessage` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  chatMessage_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: ChatMessage_Data!
+  ): ChatMessage_KeyOutput! @fdc_generated(from: "ChatMessage", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `ChatParticipant` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  chatParticipant_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: ChatParticipant_Data!
+  ): ChatParticipant_KeyOutput! @fdc_generated(from: "ChatParticipant", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `ChatThread` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  chatThread_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: ChatThread_Data!
+  ): ChatThread_KeyOutput! @fdc_generated(from: "ChatThread", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Comment` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  comment_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Comment_Data!
+  ): Comment_KeyOutput! @fdc_generated(from: "Comment", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Connection` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  connection_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Connection_Data!
+  ): Connection_KeyOutput! @fdc_generated(from: "Connection", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Listing` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  listing_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Listing_Data!
+  ): Listing_KeyOutput! @fdc_generated(from: "Listing", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Post` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  post_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Post_Data!
+  ): Post_KeyOutput! @fdc_generated(from: "Post", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `PostLike` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  postLike_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: PostLike_Data!
+  ): PostLike_KeyOutput! @fdc_generated(from: "PostLike", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Repost` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  repost_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Repost_Data!
+  ): Repost_KeyOutput! @fdc_generated(from: "Repost", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Spot` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  spot_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Spot_Data!
+  ): Spot_KeyOutput! @fdc_generated(from: "Spot", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Tribe` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  tribe_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Tribe_Data!
+  ): Tribe_KeyOutput! @fdc_generated(from: "Tribe", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `User` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  user_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: User_Data!
+  ): User_KeyOutput! @fdc_generated(from: "User", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert `BusinessPage` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  businessPage_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [BusinessPage_Data!]!
+  ): [BusinessPage_KeyOutput!]! @fdc_generated(from: "BusinessPage", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `BusinessRole` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  businessRole_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [BusinessRole_Data!]!
+  ): [BusinessRole_KeyOutput!]! @fdc_generated(from: "BusinessRole", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `ChatMessage` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  chatMessage_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [ChatMessage_Data!]!
+  ): [ChatMessage_KeyOutput!]! @fdc_generated(from: "ChatMessage", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `ChatParticipant` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  chatParticipant_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [ChatParticipant_Data!]!
+  ): [ChatParticipant_KeyOutput!]! @fdc_generated(from: "ChatParticipant", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `ChatThread` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  chatThread_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [ChatThread_Data!]!
+  ): [ChatThread_KeyOutput!]! @fdc_generated(from: "ChatThread", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Comment` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  comment_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Comment_Data!]!
+  ): [Comment_KeyOutput!]! @fdc_generated(from: "Comment", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Connection` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  connection_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Connection_Data!]!
+  ): [Connection_KeyOutput!]! @fdc_generated(from: "Connection", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Listing` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  listing_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Listing_Data!]!
+  ): [Listing_KeyOutput!]! @fdc_generated(from: "Listing", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Post` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  post_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Post_Data!]!
+  ): [Post_KeyOutput!]! @fdc_generated(from: "Post", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `PostLike` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  postLike_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [PostLike_Data!]!
+  ): [PostLike_KeyOutput!]! @fdc_generated(from: "PostLike", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Repost` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  repost_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Repost_Data!]!
+  ): [Repost_KeyOutput!]! @fdc_generated(from: "Repost", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Spot` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  spot_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Spot_Data!]!
+  ): [Spot_KeyOutput!]! @fdc_generated(from: "Spot", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Tribe` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  tribe_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Tribe_Data!]!
+  ): [Tribe_KeyOutput!]! @fdc_generated(from: "Tribe", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `User` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  user_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [User_Data!]!
+  ): [User_KeyOutput!]! @fdc_generated(from: "User", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert or update a single `BusinessPage` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `BusinessPage`.
+  """
+  businessPage_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: BusinessPage_Data!
+  ): BusinessPage_KeyOutput! @fdc_generated(from: "BusinessPage", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `BusinessRole` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `BusinessRole`.
+  """
+  businessRole_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: BusinessRole_Data!
+  ): BusinessRole_KeyOutput! @fdc_generated(from: "BusinessRole", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `ChatMessage` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ChatMessage`.
+  """
+  chatMessage_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: ChatMessage_Data!
+  ): ChatMessage_KeyOutput! @fdc_generated(from: "ChatMessage", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `ChatParticipant` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ChatParticipant`.
+  """
+  chatParticipant_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: ChatParticipant_Data!
+  ): ChatParticipant_KeyOutput! @fdc_generated(from: "ChatParticipant", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `ChatThread` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ChatThread`.
+  """
+  chatThread_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: ChatThread_Data!
+  ): ChatThread_KeyOutput! @fdc_generated(from: "ChatThread", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Comment` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Comment`.
+  """
+  comment_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Comment_Data!
+  ): Comment_KeyOutput! @fdc_generated(from: "Comment", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Connection` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Connection`.
+  """
+  connection_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Connection_Data!
+  ): Connection_KeyOutput! @fdc_generated(from: "Connection", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Listing` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Listing`.
+  """
+  listing_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Listing_Data!
+  ): Listing_KeyOutput! @fdc_generated(from: "Listing", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Post` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Post`.
+  """
+  post_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Post_Data!
+  ): Post_KeyOutput! @fdc_generated(from: "Post", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `PostLike` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PostLike`.
+  """
+  postLike_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: PostLike_Data!
+  ): PostLike_KeyOutput! @fdc_generated(from: "PostLike", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Repost` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Repost`.
+  """
+  repost_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Repost_Data!
+  ): Repost_KeyOutput! @fdc_generated(from: "Repost", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Spot` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Spot`.
+  """
+  spot_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Spot_Data!
+  ): Spot_KeyOutput! @fdc_generated(from: "Spot", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Tribe` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Tribe`.
+  """
+  tribe_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Tribe_Data!
+  ): Tribe_KeyOutput! @fdc_generated(from: "Tribe", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `User` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `User`.
+  """
+  user_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: User_Data!
+  ): User_KeyOutput! @fdc_generated(from: "User", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update `BusinessPage` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `BusinessPage`.
+  """
+  businessPage_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [BusinessPage_Data!]!
+  ): [BusinessPage_KeyOutput!]! @fdc_generated(from: "BusinessPage", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `BusinessRole` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `BusinessRole`.
+  """
+  businessRole_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [BusinessRole_Data!]!
+  ): [BusinessRole_KeyOutput!]! @fdc_generated(from: "BusinessRole", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `ChatMessage` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ChatMessage`.
+  """
+  chatMessage_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [ChatMessage_Data!]!
+  ): [ChatMessage_KeyOutput!]! @fdc_generated(from: "ChatMessage", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `ChatParticipant` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ChatParticipant`.
+  """
+  chatParticipant_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [ChatParticipant_Data!]!
+  ): [ChatParticipant_KeyOutput!]! @fdc_generated(from: "ChatParticipant", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `ChatThread` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ChatThread`.
+  """
+  chatThread_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [ChatThread_Data!]!
+  ): [ChatThread_KeyOutput!]! @fdc_generated(from: "ChatThread", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Comment` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Comment`.
+  """
+  comment_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Comment_Data!]!
+  ): [Comment_KeyOutput!]! @fdc_generated(from: "Comment", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Connection` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Connection`.
+  """
+  connection_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Connection_Data!]!
+  ): [Connection_KeyOutput!]! @fdc_generated(from: "Connection", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Listing` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Listing`.
+  """
+  listing_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Listing_Data!]!
+  ): [Listing_KeyOutput!]! @fdc_generated(from: "Listing", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Post` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Post`.
+  """
+  post_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Post_Data!]!
+  ): [Post_KeyOutput!]! @fdc_generated(from: "Post", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `PostLike` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `PostLike`.
+  """
+  postLike_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [PostLike_Data!]!
+  ): [PostLike_KeyOutput!]! @fdc_generated(from: "PostLike", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Repost` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Repost`.
+  """
+  repost_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Repost_Data!]!
+  ): [Repost_KeyOutput!]! @fdc_generated(from: "Repost", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Spot` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Spot`.
+  """
+  spot_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Spot_Data!]!
+  ): [Spot_KeyOutput!]! @fdc_generated(from: "Spot", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Tribe` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Tribe`.
+  """
+  tribe_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Tribe_Data!]!
+  ): [Tribe_KeyOutput!]! @fdc_generated(from: "Tribe", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `User` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `User`.
+  """
+  user_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [User_Data!]!
+  ): [User_KeyOutput!]! @fdc_generated(from: "User", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Update a single `BusinessPage` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `BusinessPage` or `null` if not found.
+  """
+  businessPage_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: BusinessPage_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: BusinessPage_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: BusinessPage_Data!
+  ): BusinessPage_KeyOutput @fdc_generated(from: "BusinessPage", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `BusinessRole` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `BusinessRole` or `null` if not found.
+  """
+  businessRole_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: BusinessRole_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: BusinessRole_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: BusinessRole_Data!
+  ): BusinessRole_KeyOutput @fdc_generated(from: "BusinessRole", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `ChatMessage` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `ChatMessage` or `null` if not found.
+  """
+  chatMessage_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatMessage_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatMessage_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: ChatMessage_Data!
+  ): ChatMessage_KeyOutput @fdc_generated(from: "ChatMessage", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `ChatParticipant` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `ChatParticipant` or `null` if not found.
+  """
+  chatParticipant_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatParticipant_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatParticipant_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: ChatParticipant_Data!
+  ): ChatParticipant_KeyOutput @fdc_generated(from: "ChatParticipant", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `ChatThread` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `ChatThread` or `null` if not found.
+  """
+  chatThread_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatThread_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatThread_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: ChatThread_Data!
+  ): ChatThread_KeyOutput @fdc_generated(from: "ChatThread", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Comment` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Comment` or `null` if not found.
+  """
+  comment_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Comment_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Comment_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Comment_Data!
+  ): Comment_KeyOutput @fdc_generated(from: "Comment", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Connection` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Connection` or `null` if not found.
+  """
+  connection_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Connection_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Connection_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Connection_Data!
+  ): Connection_KeyOutput @fdc_generated(from: "Connection", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Listing` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Listing` or `null` if not found.
+  """
+  listing_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Listing_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Listing_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Listing_Data!
+  ): Listing_KeyOutput @fdc_generated(from: "Listing", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Post` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Post` or `null` if not found.
+  """
+  post_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Post_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Post_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Post_Data!
+  ): Post_KeyOutput @fdc_generated(from: "Post", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `PostLike` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `PostLike` or `null` if not found.
+  """
+  postLike_update(
+    """
+    The key used to identify the object.
+    """
+    key: PostLike_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PostLike_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: PostLike_Data!
+  ): PostLike_KeyOutput @fdc_generated(from: "PostLike", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Repost` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Repost` or `null` if not found.
+  """
+  repost_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Repost_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Repost_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Repost_Data!
+  ): Repost_KeyOutput @fdc_generated(from: "Repost", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Spot` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Spot` or `null` if not found.
+  """
+  spot_update(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Spot_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Spot_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Spot_Data!
+  ): Spot_KeyOutput @fdc_generated(from: "Spot", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Tribe` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Tribe` or `null` if not found.
+  """
+  tribe_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Tribe_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Tribe_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Tribe_Data!
+  ): Tribe_KeyOutput @fdc_generated(from: "Tribe", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `User` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `User` or `null` if not found.
+  """
+  user_update(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: User_Data!
+  ): User_KeyOutput @fdc_generated(from: "User", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update `BusinessPage` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  businessPage_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: BusinessPage_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: BusinessPage_Data!
+  ): Int! @fdc_generated(from: "BusinessPage", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `BusinessRole` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  businessRole_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: BusinessRole_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: BusinessRole_Data!
+  ): Int! @fdc_generated(from: "BusinessRole", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `ChatMessage` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  chatMessage_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: ChatMessage_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: ChatMessage_Data!
+  ): Int! @fdc_generated(from: "ChatMessage", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `ChatParticipant` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  chatParticipant_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: ChatParticipant_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: ChatParticipant_Data!
+  ): Int! @fdc_generated(from: "ChatParticipant", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `ChatThread` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  chatThread_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: ChatThread_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: ChatThread_Data!
+  ): Int! @fdc_generated(from: "ChatThread", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Comment` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  comment_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Comment_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Comment_Data!
+  ): Int! @fdc_generated(from: "Comment", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Connection` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  connection_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Connection_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Connection_Data!
+  ): Int! @fdc_generated(from: "Connection", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Listing` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  listing_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Listing_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Listing_Data!
+  ): Int! @fdc_generated(from: "Listing", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Post` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  post_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Post_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Post_Data!
+  ): Int! @fdc_generated(from: "Post", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `PostLike` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  postLike_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: PostLike_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: PostLike_Data!
+  ): Int! @fdc_generated(from: "PostLike", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Repost` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  repost_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Repost_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Repost_Data!
+  ): Int! @fdc_generated(from: "Repost", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Spot` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  spot_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Spot_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Spot_Data!
+  ): Int! @fdc_generated(from: "Spot", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Tribe` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  tribe_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Tribe_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Tribe_Data!
+  ): Int! @fdc_generated(from: "Tribe", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `User` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  user_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: User_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: User_Data!
+  ): Int! @fdc_generated(from: "User", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Delete a single `BusinessPage` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  businessPage_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: BusinessPage_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: BusinessPage_FirstRow
+  ): BusinessPage_KeyOutput @fdc_generated(from: "BusinessPage", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `BusinessRole` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  businessRole_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: BusinessRole_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: BusinessRole_FirstRow
+  ): BusinessRole_KeyOutput @fdc_generated(from: "BusinessRole", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `ChatMessage` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  chatMessage_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatMessage_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatMessage_FirstRow
+  ): ChatMessage_KeyOutput @fdc_generated(from: "ChatMessage", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `ChatParticipant` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  chatParticipant_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatParticipant_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatParticipant_FirstRow
+  ): ChatParticipant_KeyOutput @fdc_generated(from: "ChatParticipant", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `ChatThread` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  chatThread_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: ChatThread_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ChatThread_FirstRow
+  ): ChatThread_KeyOutput @fdc_generated(from: "ChatThread", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Comment` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  comment_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Comment_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Comment_FirstRow
+  ): Comment_KeyOutput @fdc_generated(from: "Comment", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Connection` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  connection_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Connection_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Connection_FirstRow
+  ): Connection_KeyOutput @fdc_generated(from: "Connection", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Listing` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  listing_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Listing_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Listing_FirstRow
+  ): Listing_KeyOutput @fdc_generated(from: "Listing", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Post` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  post_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Post_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Post_FirstRow
+  ): Post_KeyOutput @fdc_generated(from: "Post", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `PostLike` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  postLike_delete(
+    """
+    The key used to identify the object.
+    """
+    key: PostLike_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: PostLike_FirstRow
+  ): PostLike_KeyOutput @fdc_generated(from: "PostLike", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Repost` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  repost_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Repost_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Repost_FirstRow
+  ): Repost_KeyOutput @fdc_generated(from: "Repost", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Spot` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  spot_delete(
+    """
+    The unique ID of the object.
+    """
+    id: Int
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: Int_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Spot_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Spot_FirstRow
+  ): Spot_KeyOutput @fdc_generated(from: "Spot", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Tribe` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  tribe_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: Tribe_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Tribe_FirstRow
+  ): Tribe_KeyOutput @fdc_generated(from: "Tribe", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `User` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  user_delete(
+    """
+    The unique ID of the object.
+    """
+    id: String
+
+    """
+    ✨ `_expr` server value variant of `id` (The unique ID of the object.)
+    """
+    id_expr: String_Expr
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+  ): User_KeyOutput @fdc_generated(from: "User", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete `BusinessPage` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  businessPage_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: BusinessPage_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessPage", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `BusinessRole` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  businessRole_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: BusinessRole_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "BusinessRole", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `ChatMessage` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  chatMessage_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: ChatMessage_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "ChatMessage", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `ChatParticipant` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  chatParticipant_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: ChatParticipant_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "ChatParticipant", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `ChatThread` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  chatThread_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: ChatThread_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "ChatThread", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Comment` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  comment_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Comment_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Comment", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Connection` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  connection_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Connection_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Connection", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Listing` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  listing_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Listing_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Listing", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Post` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  post_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Post_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Post", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `PostLike` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  postLike_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: PostLike_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "PostLike", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Repost` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  repost_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Repost_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Repost", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Spot` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  spot_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Spot_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Spot", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Tribe` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  tribe_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Tribe_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Tribe", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `User` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  user_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: User_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "User", purpose: DELETE_MULTIPLE)
+}

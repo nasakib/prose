@@ -1,0 +1,182 @@
+
+# Defines the data model for the Spots feature, which allows users to save and
+# manage their favorite places.
+
+type Spot @table(name: "spots") {
+  id: Int! @col(name: "id", dataType: "serial")
+  name: String! @col(name: "name")
+  notes: String @col(name: "notes")
+
+  # The Google Place ID for this spot, used to fetch details from the Google Maps API.
+  googlePlaceId: String @col(name: "google_place_id")
+
+  # The user who saved this spot.
+  userId: String! @col(name: "user_id")
+  user: User! @ref(fields: "userId")
+}
+
+type User @table(name: "users") {
+  id: String! @col(name: "id")
+  name: String @col(name: "name")
+  username: String @col(name: "username")
+  email: String @col(name: "email")
+  authTier: Int @col(name: "auth_tier") @default(value: 0)
+
+
+}
+
+type BusinessPage @table(name: "business_pages") {
+  id: String! @col(name: "id")
+  name: String! @col(name: "name")
+  username: String @col(name: "username")
+  description: String @col(name: "description")
+  authTier: Int @col(name: "auth_tier") @default(value: 0)
+  ownerId: String! @col(name: "owner_id")
+  owner: User! @ref(fields: "ownerId")
+
+
+}
+
+type BusinessRole @table(name: "business_roles") {
+  id: Int! @col(name: "id", dataType: "serial")
+  userId: String! @col(name: "user_id")
+  businessPageId: String! @col(name: "business_page_id")
+  role: String! @col(name: "role") # e.g., 'ADMIN', 'EDITOR', 'VIEWER'
+  user: User! @ref(fields: "userId")
+  businessPage: BusinessPage! @ref(fields: "businessPageId")
+}
+
+type Tribe @table(name: "tribes") {
+  id: String! @col(name: "id")
+  name: String! @col(name: "name")
+  description: String @col(name: "description")
+  creatorId: String! @col(name: "creator_id")
+  creator: User! @ref(fields: "creatorId")
+
+
+}
+
+type Post @table(name: "posts") {
+  id: Int! @col(name: "id", dataType: "serial")
+  content: String! @col(name: "content")
+  authorUserId: String @col(name: "author_user_id")
+  authorBusinessPageId: String @col(name: "author_business_page_id")
+  tribeId: String @col(name: "tribe_id")
+  googlePlaceId: String @col(name: "google_place_id")
+  locationName: String @col(name: "location_name")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  
+  user: User @ref(fields: "authorUserId")
+  businessPage: BusinessPage @ref(fields: "authorBusinessPageId")
+  tribe: Tribe @ref(fields: "tribeId")
+  
+
+}
+
+type Repost @table(name: "reposts") {
+  id: Int! @col(name: "id", dataType: "serial")
+  postId: Int! @col(name: "post_id")
+  userId: String @col(name: "user_id")
+  businessPageId: String @col(name: "business_page_id")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+
+  post: Post! @ref(fields: "postId")
+  user: User @ref(fields: "userId")
+  businessPage: BusinessPage @ref(fields: "businessPageId")
+}
+
+type PostLike @table(name: "post_likes", key: ["postId", "userId"]) {
+  postId: Int! @col(name: "post_id")
+  userId: String! @col(name: "user_id")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+
+  post: Post! @ref(fields: "postId")
+  user: User! @ref(fields: "userId")
+}
+
+type Comment @table(name: "comments") {
+  id: Int! @col(name: "id", dataType: "serial")
+  content: String! @col(name: "content")
+  postId: Int! @col(name: "post_id")
+  authorUserId: String @col(name: "author_user_id")
+  authorBusinessPageId: String @col(name: "author_business_page_id")
+  parentId: Int @col(name: "parent_id")
+  googlePlaceId: String @col(name: "google_place_id")
+  locationName: String @col(name: "location_name")
+  planId: String @col(name: "plan_id")
+  mediaUrls: [String!] @col(name: "media_urls")
+  mediaType: String @col(name: "media_type") @default(value: "none")
+  latitude: Float @col(name: "latitude")
+  longitude: Float @col(name: "longitude")
+  city: String @col(name: "city")
+  state: String @col(name: "state")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+
+  post: Post! @ref(fields: "postId")
+  user: User @ref(fields: "authorUserId")
+  businessPage: BusinessPage @ref(fields: "authorBusinessPageId")
+  parent: Comment @ref(fields: "parentId")
+}
+
+type Listing @table(name: "listings") {
+  id: Int! @col(name: "id", dataType: "serial")
+  title: String! @col(name: "title")
+  description: String @col(name: "description")
+  price: Float @col(name: "price")
+  sellerUserId: String @col(name: "seller_user_id")
+  sellerBusinessPageId: String @col(name: "seller_business_page_id")
+  user: User @ref(fields: "sellerUserId")
+  businessPage: BusinessPage @ref(fields: "sellerBusinessPageId")
+}
+
+type ChatThread @table(name: "chat_threads") {
+  id: String! @col(name: "id")
+  type: String! @col(name: "type") # '1:1', 'GROUP', 'TRIBE'
+  tribeId: String @col(name: "tribe_id")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  updatedAt: Timestamp! @col(name: "updated_at") @default(expr: "request.time")
+  
+  tribe: Tribe @ref(fields: "tribeId")
+
+}
+
+type ChatMessage @table(name: "chat_messages") {
+  id: Int! @col(name: "id", dataType: "serial")
+  threadId: String! @col(name: "thread_id")
+  authorUserId: String @col(name: "author_user_id")
+  authorBusinessPageId: String @col(name: "author_business_page_id")
+  content: String! @col(name: "content")
+  replyToId: Int @col(name: "reply_to_id")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  
+  thread: ChatThread! @ref(fields: "threadId")
+  user: User @ref(fields: "authorUserId")
+  businessPage: BusinessPage @ref(fields: "authorBusinessPageId")
+  replyTo: ChatMessage @ref(fields: "replyToId")
+}
+
+type ChatParticipant @table(name: "chat_participants") {
+  id: Int! @col(name: "id", dataType: "serial")
+  threadId: String! @col(name: "thread_id")
+  userId: String @col(name: "user_id")
+  businessPageId: String @col(name: "business_page_id")
+  joinedAt: Timestamp! @col(name: "joined_at") @default(expr: "request.time")
+
+  thread: ChatThread! @ref(fields: "threadId")
+  user: User @ref(fields: "userId")
+  businessPage: BusinessPage @ref(fields: "businessPageId")
+}
+
+type Connection @table(name: "connections") {
+  id: Int! @col(name: "id", dataType: "serial")
+  followerUserId: String @col(name: "follower_user_id")
+  followerBusinessPageId: String @col(name: "follower_business_page_id")
+  followingUserId: String @col(name: "following_user_id")
+  followingBusinessPageId: String @col(name: "following_business_page_id")
+  createdAt: Timestamp! @col(name: "created_at") @default(expr: "request.time")
+  
+  followerUser: User @ref(fields: "followerUserId")
+  followerBusinessPage: BusinessPage @ref(fields: "followerBusinessPageId")
+  followingUser: User @ref(fields: "followingUserId")
+  followingBusinessPage: BusinessPage @ref(fields: "followingBusinessPageId")
+}

@@ -1,0 +1,266 @@
+# Mutations for social features
+
+mutation CreatePost($content: String!, $authorUserId: String, $authorBusinessPageId: String, $tribeId: String, $googlePlaceId: String, $locationName: String) {
+  post_insert(data: {
+    content: $content,
+    authorUserId: $authorUserId,
+    authorBusinessPageId: $authorBusinessPageId,
+    tribeId: $tribeId,
+    googlePlaceId: $googlePlaceId,
+    locationName: $locationName
+  })
+}
+
+mutation LikePost($postId: Int!, $userId: String!) {
+  postLike_insert(data: {
+    postId: $postId,
+    userId: $userId
+  })
+}
+
+mutation UnlikePost($postId: Int!, $userId: String!) {
+  postLike_delete(key: {
+    postId: $postId,
+    userId: $userId
+  })
+}
+
+mutation RepostPost($postId: Int!, $userId: String, $businessPageId: String) {
+  repost_insert(data: {
+    postId: $postId,
+    userId: $userId,
+    businessPageId: $businessPageId
+  })
+}
+
+mutation AddComment($postId: Int!, $content: String!, $authorUserId: String, $authorBusinessPageId: String, $parentId: Int, $googlePlaceId: String, $locationName: String, $planId: String, $mediaUrls: [String!], $mediaType: String, $latitude: Float, $longitude: Float, $city: String, $state: String) {
+  comment_insert(data: {
+    postId: $postId,
+    content: $content,
+    authorUserId: $authorUserId,
+    authorBusinessPageId: $authorBusinessPageId,
+    parentId: $parentId,
+    googlePlaceId: $googlePlaceId,
+    locationName: $locationName,
+    planId: $planId,
+    mediaUrls: $mediaUrls,
+    mediaType: $mediaType,
+    latitude: $latitude,
+    longitude: $longitude,
+    city: $city,
+    state: $state
+  })
+}
+
+# Connection Mutations
+
+mutation FollowActor($followerUserId: String, $followerBusinessPageId: String, $followingUserId: String, $followingBusinessPageId: String) {
+  connection_insert(data: {
+    followerUserId: $followerUserId,
+    followerBusinessPageId: $followerBusinessPageId,
+    followingUserId: $followingUserId,
+    followingBusinessPageId: $followingBusinessPageId
+  })
+}
+
+mutation UnfollowActor($followerUserId: String, $followerBusinessPageId: String, $followingUserId: String, $followingBusinessPageId: String) {
+  connection_deleteMany(where: {
+    followerUserId: { eq: $followerUserId },
+    followerBusinessPageId: { eq: $followerBusinessPageId },
+    followingUserId: { eq: $followingUserId },
+    followingBusinessPageId: { eq: $followingBusinessPageId }
+  })
+}
+
+# Messaging Mutations
+
+mutation CreateChatThread($id: String!, $type: String!, $tribeId: String) {
+  chatThread_insert(data: {
+    id: $id,
+    type: $type,
+    tribeId: $tribeId
+  })
+}
+
+mutation AddChatParticipant($threadId: String!, $userId: String, $businessPageId: String) {
+  chatParticipant_insert(data: {
+    threadId: $threadId,
+    userId: $userId,
+    businessPageId: $businessPageId
+  })
+}
+
+mutation SendChatMessage($threadId: String!, $content: String!, $authorUserId: String, $authorBusinessPageId: String, $replyToId: Int) {
+  chatMessage_insert(data: {
+    threadId: $threadId,
+    content: $content,
+    authorUserId: $authorUserId,
+    authorBusinessPageId: $authorBusinessPageId,
+    replyToId: $replyToId
+  })
+}
+
+# Queries for social features
+
+query GetPulse($limit: Int = 20) @auth(level: PUBLIC) {
+  posts(orderBy: [{ createdAt: DESC }], limit: $limit) {
+    id
+    content
+    createdAt
+    authorUserId
+    authorBusinessPageId
+    googlePlaceId
+    locationName
+    user {
+      id
+      name
+      username
+      authTier
+    }
+    businessPage {
+      id
+      name
+      username
+      authTier
+    }
+    tribe {
+      id
+      name
+    }
+    likes: postLikes_on_post {
+      userId
+    }
+    reposts: reposts_on_post {
+      id
+      userId
+      businessPageId
+    }
+    comments: comments_on_post {
+      id
+      content
+      createdAt
+      authorUserId
+      authorBusinessPageId
+      parentId
+      user {
+        name
+        username
+      authTier
+      }
+      businessPage {
+        name
+        username
+      authTier
+      }
+    }
+  }
+}
+
+query GetFollowingPulse($userId: String!, $limit: Int = 20) @auth(level: USER_ANON) {
+  # This is a conceptual following pulse. In a real Data Connect environment, 
+  # we'd filter posts by authorUserIds that are in the user's following list.
+  posts(
+    where: {
+      user: {
+        connections_on_followingUser: {
+          exist: {
+            followerUserId: { eq: $userId }
+          }
+        }
+      }
+    },
+    orderBy: [{ createdAt: DESC }],
+    limit: $limit
+  ) {
+    id
+    content
+    createdAt
+    authorUserId
+    authorBusinessPageId
+    user {
+      id
+      name
+      username
+      authTier
+    }
+    likes: postLikes_on_post { userId }
+    reposts: reposts_on_post { id }
+    comments: comments_on_post { id }
+  }
+}
+
+query GetActorPosts($userId: String, $businessPageId: String) {
+  posts(
+    where: {
+      _or: [
+        { authorUserId: { eq: $userId } },
+        { authorBusinessPageId: { eq: $businessPageId } }
+      ]
+    },
+    orderBy: [{ createdAt: DESC }]
+  ) {
+    id
+    content
+    createdAt
+    likes: postLikes_on_post {
+      userId
+    }
+  }
+}
+
+# Messaging Queries
+
+query GetChatThreads($userId: String, $businessPageId: String) {
+  chatThreads(
+    where: {
+      chatParticipants_on_thread: {
+        exist: {
+          _or: [
+            { userId: { eq: $userId } },
+            { businessPageId: { eq: $businessPageId } }
+          ]
+        }
+      }
+    },
+    orderBy: [{ updatedAt: DESC }]
+  ) {
+    id
+    type
+    updatedAt
+    participants: chatParticipants_on_thread {
+      userId
+      businessPageId
+      user { name, username
+      authTier }
+      businessPage { name, username
+      authTier }
+    }
+    messages: chatMessages_on_thread(limit: 1, orderBy: [{ createdAt: DESC }]) {
+      content
+      createdAt
+    }
+  }
+}
+
+query GetChatMessages($threadId: String!, $limit: Int = 50) {
+  chatMessages(
+    where: { threadId: { eq: $threadId } },
+    orderBy: [{ createdAt: DESC }],
+    limit: $limit
+  ) {
+    id
+    content
+    createdAt
+    authorUserId
+    authorBusinessPageId
+    replyToId
+    user { name }
+    businessPage { name }
+    replyTo {
+      id
+      content
+      user { name }
+      businessPage { name }
+    }
+  }
+}

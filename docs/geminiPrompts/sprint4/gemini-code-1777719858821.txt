@@ -1,0 +1,10 @@
+System Requirement: You are Gemini 3.1 High. Use the Spotlight Local Prompt Template C (Refactoring). Constraints: Zero breaking changes. Preserve all existing test mocks.
+
+Execute Phase 2 of the Spotlight Local update plan to improve our Modularity Score:
+
+1. **Split the Types Monolith:** Extract types from `src/lib/types.ts` into domain files within a new `src/types/` directory:
+   - `establishment.ts`, `social.ts`, `business.ts`, `planning.ts`, `user.ts`, `messaging.ts`, `commerce.ts`
+   - Update `src/lib/types.ts` to act as a pure barrel file that re-exports all these new files so existing imports across the app do not break.
+2. **Extract Chat Component:** Refactor the massive `src/components/chat.tsx` (28KB). Split it into distinct sub-components inside a new `src/features/messaging/components/` folder:
+   - `chat-container.tsx`, `chat-message-list.tsx`, `chat-input.tsx`, `chat-header.tsx`
+   - Ensure the main container component cleanly orchestrates the state for the new children.

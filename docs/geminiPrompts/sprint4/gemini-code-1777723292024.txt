@@ -1,0 +1,7 @@
+System Requirement: You are Gemini 3.1 Low. Use the Spotlight Local Prompt Template A (Feature Implementation).
+
+Execute Phase 4 of the Spotlight Local update plan:
+
+1. **Plan Sharing via Deep Link:** Open `src/app/plan/[planId]/page.tsx`. Implement Next.js `generateMetadata`. Fetch the public plan data and generate rich Open Graph (OG) tags (`og:title`, `og:description`) so users get beautiful previews when sharing URLs.
+2. **Status Badges:** Open `src/features/feed/components/post-card.tsx`. Add a small UI badge showing the author's status (from `statusMessage`) next to their name, conditionally rendering it only if `statusExpiresAt` is valid and in the future.
+3. **Quick Reactions:** Add an emoji reaction bar (👍 🔥 😂) to the `post-card.tsx`. In the relevant server actions file, create a lightweight `addQuickReactionAction(idToken, postId, emoji)` that uses a Firestore `FieldValue.increment` to update an `emojis` map on the post document.
