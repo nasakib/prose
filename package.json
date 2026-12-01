@@ -61,7 +61,7 @@
     "embla-carousel-react": "^8.1.5",
     "eslint": "^9.17.0",
     "eslint-config-next": "15.5.29",
-    "firebase": "^12.5.0",
+    "firebase": "^13.4.0",
     "firebase-admin": "^13.7.0",
     "framer-motion": "^12.38.0",
     "genkit": "^1.31.0",
