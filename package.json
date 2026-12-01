@@ -98,7 +98,7 @@
     "dotenv-cli": "^11.0.0",
     "genkit-cli": "^1.22.0",
     "hardhat": "^3.9.0",
-    "jsdom": "^29.0.2",
+    "jsdom": "^31.0.1",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
     "vite": "^8.0.10",
